@@ -163,7 +163,7 @@
       <div class="flex flex-col gap-3 text-sm font-medium text-slatebody dark:text-gray-300">
         <a href="#about" class="mobile-nav-link py-1 hover:text-ink dark:hover:text-white">About</a>
         <a href="#work" class="mobile-nav-link py-1 hover:text-ink dark:hover:text-white">Work &amp; Ventures</a>
-        <a href="#research" class="mobile-nav-link py-1 hover:text-ink dark:hover:text-white">Research &amp; Awards</a>
+        <a href="#research" class="mobile-nav-link py-1 hover:text-ink dark:hover:text-white">Research</a>
         <a href="#journey" class="mobile-nav-link py-1 hover:text-ink dark:hover:text-white">Journey</a>
         <a href="#capabilities" class="mobile-nav-link py-1 hover:text-ink dark:hover:text-white">Capabilities</a>
         <a href="#vision" class="mobile-nav-link py-1 hover:text-ink dark:hover:text-white">Vision</a>
@@ -476,7 +476,7 @@
           </p>
         </div>
 
-        <div class="grid md:grid-cols-2 gap-6 mb-14">
+        <div class="grid md:grid-cols-2 gap-6">
           <!-- Research 1 -->
           <article class="card-hover p-7 rounded-2xl bg-alabaster dark:bg-obsidian border border-hairline dark:border-darkline flex flex-col justify-between">
             <div>
@@ -521,35 +521,6 @@
           </article>
         </div>
 
-        <!-- Literary Awards -->
-        <div class="pt-10 border-t border-hairline dark:border-darkline">
-          <div class="flex items-center justify-between mb-6">
-            <h3 class="font-editorial text-xl sm:text-2xl font-semibold text-ink dark:text-white">Awards &amp; Literary Recognition</h3>
-            <span class="text-xs text-slatebody dark:text-gray-400">Institutional Level</span>
-          </div>
-          <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
-            <div class="p-5 rounded-xl bg-white dark:bg-surface border border-hairline dark:border-darkline">
-              <span class="inline-block text-[10px] font-semibold uppercase tracking-[0.16em] text-brass mb-2">First Prize</span>
-              <p class="text-sm font-medium text-ink dark:text-white leading-snug">Arabic Poetry Contest (Musha’arah)</p>
-              <p class="text-xs text-slatebody dark:text-gray-400 mt-1.5">KMO Islamic Academy</p>
-            </div>
-            <div class="p-5 rounded-xl bg-white dark:bg-surface border border-hairline dark:border-darkline">
-              <span class="inline-block text-[10px] font-semibold uppercase tracking-[0.16em] text-brass mb-2">First Prize</span>
-              <p class="text-sm font-medium text-ink dark:text-white leading-snug">Arabic Poetry</p>
-              <p class="text-xs text-slatebody dark:text-gray-400 mt-1.5">Institutional level</p>
-            </div>
-            <div class="p-5 rounded-xl bg-white dark:bg-surface border border-hairline dark:border-darkline">
-              <span class="inline-block text-[10px] font-semibold uppercase tracking-[0.16em] text-emeralddeep dark:text-emerald-300 mb-2">Second Prize</span>
-              <p class="text-sm font-medium text-ink dark:text-white leading-snug">Arabic Essay Writing</p>
-              <p class="text-xs text-slatebody dark:text-gray-400 mt-1.5">KMO Islamic Academy</p>
-            </div>
-            <div class="p-5 rounded-xl bg-white dark:bg-surface border border-hairline dark:border-darkline">
-              <span class="inline-block text-[10px] font-semibold uppercase tracking-[0.16em] text-emeralddeep dark:text-emerald-300 mb-2">Second Prize</span>
-              <p class="text-sm font-medium text-ink dark:text-white leading-snug">Arabic Short Story Writing</p>
-              <p class="text-xs text-slatebody dark:text-gray-400 mt-1.5">KMO Islamic Academy</p>
-            </div>
-          </div>
-        </div>
       </div>
     </section>
 
@@ -822,6 +793,37 @@
     </div>
   </div>
 
+  <!-- Journey Image / Poster Gallery Modal -->
+  <div id="galleryModal" class="modal-backdrop fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="galleryTitle">
+    <div class="modal-panel w-full max-w-3xl rounded-2xl bg-white dark:bg-surface border border-hairline dark:border-darkline shadow-2xl overflow-hidden relative">
+      <div class="flex items-center justify-between gap-4 px-5 py-4 border-b border-hairline dark:border-darkline">
+        <div class="min-w-0">
+          <p id="gallerySubtitle" class="text-[11px] font-semibold uppercase tracking-[0.14em] text-brass truncate"></p>
+          <h3 id="galleryTitle" class="font-editorial text-lg sm:text-xl font-semibold text-ink dark:text-white truncate"></h3>
+        </div>
+        <button id="closeGallery" type="button" aria-label="Close gallery"
+          class="w-8 h-8 rounded-full border border-hairline dark:border-darkline flex items-center justify-center text-slatebody dark:text-gray-300 hover:bg-black/5 dark:hover:bg-white/10 shrink-0">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <div class="relative bg-black/5 dark:bg-black/40 flex items-center justify-center min-h-[280px] max-h-[68vh]">
+        <img id="galleryImg" src="" alt="" class="max-h-[68vh] w-auto max-w-full object-contain" />
+        <button id="galleryPrev" type="button" aria-label="Previous image"
+          class="hidden absolute left-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-white/90 dark:bg-surface/90 text-ink dark:text-white border border-hairline dark:border-darkline shadow-md flex items-center justify-center hover:scale-105 transition-transform">
+          <i data-lucide="chevron-left" class="w-4 h-4"></i>
+        </button>
+        <button id="galleryNext" type="button" aria-label="Next image"
+          class="hidden absolute right-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-white/90 dark:bg-surface/90 text-ink dark:text-white border border-hairline dark:border-darkline shadow-md flex items-center justify-center hover:scale-105 transition-transform">
+          <i data-lucide="chevron-right" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <div class="flex items-center justify-between gap-4 px-5 py-3 border-t border-hairline dark:border-darkline text-xs text-slatebody dark:text-gray-400">
+        <p id="galleryCaption" class="truncate"></p>
+        <span id="galleryCounter" class="shrink-0 font-medium"></span>
+      </div>
+    </div>
+  </div>
+
   <!-- Toast -->
   <div id="toast" class="toast fixed bottom-6 right-6 z-50 px-4 py-2.5 rounded-full bg-ink text-white dark:bg-alabaster dark:text-obsidian text-xs font-medium shadow-xl flex items-center gap-2">
     <i data-lucide="check" class="w-3.5 h-3.5 text-emerald-400 dark:text-emeralddeep"></i>
@@ -897,12 +899,14 @@
           role: 'Executive Member',
           org: 'SKSSF',
           detail: 'Ongoing community participation and organisational engagement.',
+          images: [{ src: 'assets/posters/skssf.jpg', caption: 'SKSSF Executive Committee Poster' }]
         },
         {
           period: '2026',
           role: 'Public Relations Officer',
           org: 'Department of Arabic Language & Literature, Darul Huda Islamic University',
           detail: 'One-year term; coordinated Sooq Ukkaz, Al-Arabi, and other departmental programmes.',
+          images: [{ src: 'assets/posters/pro.jpg', caption: 'Department of Arabic Language & Literature — General Committee (2026–27)' }]
         },
         {
           period: '2024',
@@ -941,6 +945,7 @@
           role: 'Executive Member',
           org: 'SKSSF',
           detail: 'Active community service and organisational coordination.',
+          images: [{ src: 'assets/posters/skssf.jpg', caption: 'SKSSF Executive Committee Poster' }]
         },
         {
           period: '2026',
@@ -998,17 +1003,94 @@
     const journeyContent = document.getElementById('journeyContent');
     function renderJourney(key) {
       const rows = journeyData[key] || [];
-      journeyContent.innerHTML = rows.map((item) => `
+      journeyContent.innerHTML = rows.map((item, idx) => {
+        const hasImages = Array.isArray(item.images) && item.images.length > 0;
+        const imgCount = hasImages ? item.images.length : 0;
+        const btnLabel = imgCount > 1 ? `View Photos (${imgCount})` : 'View Poster';
+        const mediaBtn = hasImages
+          ? `<button type="button" data-journey-key="${key}" data-journey-idx="${idx}"
+               class="open-gallery mt-3 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium border border-hairline dark:border-darkline text-emeralddeep dark:text-emerald-300 bg-alabaster dark:bg-obsidian hover:border-emeralddeep/50 dark:hover:border-emerald-300/50 transition-colors">
+               <i data-lucide="image" class="w-3.5 h-3.5"></i>
+               ${btnLabel}
+             </button>`
+          : '';
+        return `
         <div class="grid md:grid-cols-12 gap-2 md:gap-8 py-6 border-b border-hairline dark:border-darkline items-baseline">
           <div class="md:col-span-3 text-xs font-medium uppercase tracking-[0.12em] text-brass">${item.period}</div>
           <div class="md:col-span-4">
             <h3 class="text-base font-semibold text-ink dark:text-white">${item.role}</h3>
             <p class="text-xs text-slatebody dark:text-gray-400 mt-1">${item.org}</p>
           </div>
-          <div class="md:col-span-5 text-sm leading-relaxed text-slatebody dark:text-gray-300 mt-1 md:mt-0">${item.detail}</div>
-        </div>
-      `).join('');
+          <div class="md:col-span-5 text-sm leading-relaxed text-slatebody dark:text-gray-300 mt-1 md:mt-0">
+            <p>${item.detail}</p>
+            ${mediaBtn}
+          </div>
+        </div>`;
+      }).join('');
+      lucide.createIcons();
     }
+
+    // Lightbox gallery logic for Journey posters / photos
+    // To add images to any Leadership, Experience, or Education item above, add:
+    //   images: [{ src: 'assets/posters/my-poster.jpg', caption: 'Event poster' }]
+    const galleryModal = document.getElementById('galleryModal');
+    const galleryTitle = document.getElementById('galleryTitle');
+    const gallerySubtitle = document.getElementById('gallerySubtitle');
+    const galleryImg = document.getElementById('galleryImg');
+    const galleryCaption = document.getElementById('galleryCaption');
+    const galleryCounter = document.getElementById('galleryCounter');
+    const galleryPrev = document.getElementById('galleryPrev');
+    const galleryNext = document.getElementById('galleryNext');
+    let activeGallery = [];
+    let activeGalleryIndex = 0;
+
+    function updateGalleryView() {
+      if (!activeGallery.length) return;
+      const slide = activeGallery[activeGalleryIndex];
+      galleryImg.src = slide.src;
+      galleryImg.alt = slide.caption || galleryTitle.textContent;
+      galleryCaption.textContent = slide.caption || '';
+      galleryCounter.textContent = activeGallery.length > 1 ? `${activeGalleryIndex + 1} / ${activeGallery.length}` : '1 / 1';
+      const showNav = activeGallery.length > 1;
+      galleryPrev.classList.toggle('hidden', !showNav);
+      galleryNext.classList.toggle('hidden', !showNav);
+    }
+
+    function openGallery(item) {
+      activeGallery = item.images || [];
+      if (!activeGallery.length) return;
+      activeGalleryIndex = 0;
+      galleryTitle.textContent = item.role;
+      gallerySubtitle.textContent = `${item.period} · ${item.org}`;
+      updateGalleryView();
+      galleryModal.classList.add('open');
+    }
+
+    function closeGalleryModal() {
+      galleryModal.classList.remove('open');
+    }
+
+    journeyContent.addEventListener('click', (e) => {
+      const btn = e.target.closest('.open-gallery');
+      if (!btn) return;
+      const item = (journeyData[btn.dataset.journeyKey] || [])[Number(btn.dataset.journeyIdx)];
+      if (item) openGallery(item);
+    });
+
+    galleryPrev.addEventListener('click', () => {
+      if (!activeGallery.length) return;
+      activeGalleryIndex = (activeGalleryIndex - 1 + activeGallery.length) % activeGallery.length;
+      updateGalleryView();
+    });
+    galleryNext.addEventListener('click', () => {
+      if (!activeGallery.length) return;
+      activeGalleryIndex = (activeGalleryIndex + 1) % activeGallery.length;
+      updateGalleryView();
+    });
+    document.getElementById('closeGallery').addEventListener('click', closeGalleryModal);
+    galleryModal.addEventListener('click', (e) => {
+      if (e.target === galleryModal) closeGalleryModal();
+    });
     renderJourney('leadership');
 
     const journeyTabs = document.querySelectorAll('.journey-tab');
@@ -1078,7 +1160,13 @@
       if (e.target === modal) closeModal();
     });
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') closeModal();
+      if (e.key === 'Escape') {
+        closeModal();
+        closeGalleryModal();
+      } else if (galleryModal.classList.contains('open')) {
+        if (e.key === 'ArrowLeft') galleryPrev.click();
+        if (e.key === 'ArrowRight') galleryNext.click();
+      }
     });
 
     // Toast + Copy

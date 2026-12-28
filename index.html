@@ -1,1354 +1,296 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Muhammed Sinan — Teacher, Researcher &amp; Mentor</title>
-  <meta name="description" content="Muhammed Sinan is a teacher, researcher and mentor in Arabic Language &amp; Literature, open to teaching opportunities. Arabic and English teaching strength, research-guided teaching, student mentoring, and AI &amp; technology as a classroom advantage. Based in Wayanad, Kerala, India." />
-  <meta property="og:type" content="profile" />
-  <meta property="og:title" content="Muhammed Sinan — Teacher, Researcher &amp; Mentor" />
-  <meta property="og:description" content="Open to teaching opportunities. Arabic + English teaching, research-guided learning, mentoring, and AI &amp; technology in the classroom." />
-  <meta property="og:image" content="assets/portrait.jpg" />
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Muhammed Sinan — Teacher, Researcher &amp; Mentor" />
-  <meta name="twitter:description" content="Open to teaching opportunities in Arabic, English and Islamic studies." />
-  <link rel="manifest" href="manifest.json" />
-  <meta name="theme-color" content="#1A3C34" />
-  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <meta name="apple-mobile-web-app-title" content="Sinan" />
-  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
-  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet" />
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
-            serif: ['Playfair Display', 'Georgia', 'serif'],
-            arabic: ['Amiri', 'Traditional Arabic', 'serif'],
-          },
-          colors: {
-            alabaster: '#FAFAF8',
-            ink: '#111317',
-            slatebody: '#525866',
-            hairline: '#E6E7EB',
-            emeralddeep: '#1A3C34',
-            emeraldsoft: '#245247',
-            brass: '#9E7E43',
-            obsidian: '#0D0F12',
-            surface: '#15181F',
-            darkline: '#242934',
-          },
-        },
-      },
-    };
-  </script>
-  <style>
-    :root {
-      color-scheme: light;
-    }
-    html.dark {
-      color-scheme: dark;
-    }
-    body {
-      font-family: 'Inter', system-ui, -apple-system, sans-serif;
-      background-color: #FAFAF8;
-      color: #111317;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-    }
-    html.dark body {
-      background-color: #0D0F12;
-      color: #F2F3F5;
-    }
-    .font-editorial {
-      font-family: 'Playfair Display', Georgia, serif;
-    }
-    .font-arabic {
-      font-family: 'Amiri', 'Traditional Arabic', serif;
-      line-height: 1.85;
-    }
-    .glass-nav {
-      background-color: rgba(250, 250, 248, 0.84);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-    }
-    html.dark .glass-nav {
-      background-color: rgba(13, 15, 18, 0.82);
-    }
-    .reveal {
-      opacity: 0;
-      transform: translateY(18px);
-      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    .reveal.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-    .portrait-frame {
-      background: radial-gradient(circle at 30% 20%, #2a2b2f 0%, #141518 65%, #0c0d0f 100%);
-    }
-    .card-hover {
-      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease, box-shadow 0.28s ease;
-    }
-    .card-hover:hover {
-      transform: translateY(-2px);
-    }
-    .tab-pill {
-      transition: all 0.22s ease;
-    }
-    .modal-backdrop {
-      opacity: 0;
-      pointer-events: none;
-      transition: opacity 0.25s ease;
-    }
-    .modal-backdrop.open {
-      opacity: 1;
-      pointer-events: auto;
-    }
-    .modal-panel {
-      transform: translateY(14px) scale(0.985);
-      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    .modal-backdrop.open .modal-panel {
-      transform: translateY(0) scale(1);
-    }
-    .toast {
-      transform: translateY(16px);
-      opacity: 0;
-      pointer-events: none;
-      transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    .toast.show {
-      transform: translateY(0);
-      opacity: 1;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Muhammed Sinan — Teacher · Researcher · Mentor</title>
+<meta name="description" content="Arabic & Islamic Studies teacher. Open to teaching opportunities. 40+ students guided, 45 days teaching in Assam, 5 languages. Wayanad, Kerala.">
+<meta name="theme-color" content="#0a1628">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Muhammed Sinan — Teacher · Researcher · Mentor">
+<meta property="og:description" content="Arabic & Islamic Studies, taught so students actually get it. Open to teaching opportunities.">
+<meta property="og:image" content="assets/portrait.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Muhammed Sinan — Teacher · Researcher · Mentor">
+<meta name="twitter:description" content="Arabic & Islamic Studies, taught so students actually get it. Open to teaching opportunities.">
+<meta name="twitter:image" content="assets/portrait.jpg">
+<style>
+:root{
+  --navy:#0a1628;--navy2:#10233f;--gold:#c9a35c;--gold2:#e8cf9a;--cream:#faf7f0;--ink:#14202e;--mut:#5c6a78;
+  --card:#fff;--line:#e7dfd0;--green:#1faa55;--r:20px;
+}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.45;overflow-x:hidden;padding-bottom:76px}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+h1,h2,.serif{font-family:Georgia,"Times New Roman",serif;font-weight:600;letter-spacing:-.01em}
+.eyebrow{font-size:.72rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:50;background:rgba(10,22,40,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:#fff}
+.hbar{display:flex;align-items:center;justify-content:space-between;height:58px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800}
+.logo b{width:34px;height:34px;border:1.5px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold2);font-family:Georgia,serif;font-size:.8rem}
+.hcta{background:var(--gold);color:#1a1405;font-weight:800;font-size:.85rem;padding:9px 16px;border-radius:999px}
+/* hero */
+.hero{background:radial-gradient(900px 500px at 85% -10%,#1d3a63 0%,transparent 60%),radial-gradient(600px 400px at -10% 110%,#17304f 0%,transparent 55%),var(--navy);color:#fff;padding:96px 0 44px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto -20% -55% -20%;height:60%;background:radial-gradient(50% 100% at 50% 0%,rgba(201,163,92,.22),transparent 70%);pointer-events:none}
+.hgrid{display:grid;gap:30px;position:relative;z-index:1}
+.badge{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(232,207,154,.5);color:var(--gold2);font-size:.78rem;font-weight:700;padding:7px 14px;border-radius:999px}
+.badge i{width:8px;height:8px;border-radius:50%;background:#3ddc84;animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(61,220,132,.5)}50%{box-shadow:0 0 0 7px rgba(61,220,132,0)}}
+.hero h1{font-size:clamp(2.6rem,9vw,4.6rem);line-height:1.02;margin:16px 0 6px}
+.hero h1 em{font-style:normal;color:var(--gold2)}
+.role{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;color:#b9c7da}
+.punch{font-size:clamp(1.25rem,4.6vw,1.7rem);line-height:1.3;margin:18px 0 8px;max-width:22ch}
+.punch b{color:var(--gold2)}
+.sub{color:#b9c7da;font-size:.98rem;max-width:42ch}
+.ctas{display:flex;gap:12px;margin:24px 0 6px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:9px;font-weight:800;font-size:1rem;padding:15px 26px;border-radius:999px;min-height:54px;transition:transform .15s}
+.btn:active{transform:scale(.97)}
+.btn svg{width:19px;height:19px;flex:none}
+.b-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1a1405;box-shadow:0 10px 28px rgba(201,163,92,.35)}
+.b-wa{background:var(--green);color:#fff;box-shadow:0 10px 28px rgba(31,170,85,.3)}
+.b-ghost{border:1.5px solid rgba(255,255,255,.35);color:#fff}
+.portrait{position:relative;border-radius:26px;overflow:hidden;border:1px solid rgba(232,207,154,.45);box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.portrait img{width:100%;height:100%;object-fit:cover;aspect-ratio:5/4.4;object-position:top}
+.portrait figcaption{position:absolute;inset:auto 0 0;padding:34px 18px 14px;background:linear-gradient(transparent,rgba(6,13,24,.88));font-size:.85rem;color:#e8eef6}
+.portrait figcaption b{color:var(--gold2)}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:30px;position:relative;z-index:1}
+.stat{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--r);padding:18px 16px;text-align:center}
+.stat b{font-family:Georgia,serif;font-size:2.1rem;color:var(--gold2);display:block;line-height:1}
+.stat span{font-size:.8rem;color:#c3d0e0;font-weight:600}
+/* sections */
+section{padding:56px 0 8px}
+.shead{margin-bottom:22px}
+.shead h2{font-size:clamp(1.7rem,6vw,2.4rem);line-height:1.15;margin-top:6px}
+.shead h2 em{font-style:normal;color:#a07c33}
+.grid{display:grid;gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;box-shadow:0 6px 20px rgba(20,32,46,.05)}
+.card .ic{width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,#f4e8cd,#ecd9ab);display:grid;place-items:center;margin-bottom:12px;color:#8a6a25}
+.card .ic svg{width:22px;height:22px}
+.card h3{font-size:1.05rem;margin-bottom:4px}
+.card p{color:var(--mut);font-size:.92rem}
+/* teach */
+.teach{display:grid;gap:14px}
+.subject{border-radius:var(--r);padding:24px;color:#fff;position:relative;overflow:hidden;min-height:132px;display:flex;flex-direction:column;justify-content:flex-end}
+.subject small{letter-spacing:.18em;text-transform:uppercase;font-size:.68rem;font-weight:800;opacity:.85}
+.subject h3{font-family:Georgia,serif;font-size:1.9rem;line-height:1.1;margin:4px 0}
+.subject p{font-size:.92rem;opacity:.92}
+.subject .ar{position:absolute;top:6px;right:16px;font-size:3.4rem;opacity:.22;font-family:Georgia,serif}
+.s1{background:linear-gradient(135deg,#12315c,#0a1628)}
+.s2{background:linear-gradient(135deg,#14532d,#0b2e1a)}
+.s3{background:linear-gradient(135deg,#7a5a1e,#4a370f)}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}
+.chip{background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:9px 16px;font-weight:700;font-size:.88rem}
+.chip b{color:#a07c33}
+/* proof */
+.proof{background:var(--navy);color:#fff;border-radius:28px;padding:28px 22px}
+.proof h2{color:#fff}
+.row{display:flex;gap:16px;padding:15px 0;border-top:1px solid rgba(255,255,255,.12);align-items:baseline}
+.row:first-of-type{border-top:0}
+.row .yr{color:var(--gold2);font-weight:800;font-size:.85rem;min-width:52px}
+.row b{display:block;font-size:1rem}
+.row p{color:#b9c7da;font-size:.9rem}
+/* research + education */
+.res h3{font-family:Georgia,serif;font-size:1.2rem;line-height:1.3}
+.res .ar{font-size:1.05rem;color:#a07c33;margin-top:6px}
+.edu{display:grid;gap:0}
+.edu .row{border-top:1px solid var(--line)}
+.edu .row .yr{color:#a07c33}
+.edu .row p{color:var(--mut)}
+.ref{margin-top:14px;background:linear-gradient(135deg,#f7efdb,#f1e3c2);border:1px solid #e3d0a4;border-radius:var(--r);padding:20px}
+.ref b{font-family:Georgia,serif;font-size:1.15rem}
+.ref p{color:#6b5a33;font-size:.9rem}
+/* contact */
+.contact{background:radial-gradient(700px 380px at 50% -20%,#1d3a63,transparent 65%),var(--navy);color:#fff;border-radius:30px;padding:40px 24px;text-align:center;margin-bottom:56px}
+.contact h2{font-size:clamp(2rem,8vw,3rem);line-height:1.1;margin:8px 0}
+.contact h2 em{font-style:normal;color:var(--gold2)}
+.contact p{color:#b9c7da}
+.contact .ctas{justify-content:center}
+.cmeta{margin-top:18px;font-size:.9rem;color:#93a7bf;display:flex;gap:8px 18px;justify-content:center;flex-wrap:wrap}
+.cmeta a{color:#dbe6f2;font-weight:700}
+footer{text-align:center;color:var(--mut);font-size:.85rem;padding:0 20px 30px}
+/* sticky bar */
+.bar{position:fixed;inset:auto 12px calc(12px + env(safe-area-inset-bottom));z-index:50;display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:560px;margin:0 auto}
+.bar a{display:flex;align-items:center;justify-content:center;gap:8px;font-weight:800;font-size:1rem;padding:16px;border-radius:18px;color:#fff;box-shadow:0 14px 34px rgba(10,22,40,.35)}
+.bar svg{width:19px;height:19px}
+.bar .call{background:var(--navy2);border:1px solid rgba(232,207,154,.5)}
+.bar .wa{background:var(--green)}
+/* reveal */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.rv.in{opacity:1;transform:none}
+@media(min-width:760px){
+  body{padding-bottom:0}
+  .bar{display:none}
+  .hgrid{grid-template-columns:1.15fr .85fr;align-items:center}
+  .portrait img{aspect-ratio:5/5.6}
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .teach{grid-template-columns:repeat(3,1fr)}
+  .resgrid{grid-template-columns:repeat(2,1fr)}
+  section{padding-top:72px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
 </head>
-<body class="min-h-screen overflow-x-hidden selection:bg-emeralddeep/15 selection:text-emeralddeep dark:selection:bg-emerald-400/20 dark:selection:text-emerald-200">
+<body>
 
-  <!-- Header -->
-  <header class="glass-nav fixed top-0 inset-x-0 z-40 border-b border-hairline/80 dark:border-darkline/80">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-4">
-      <a href="#top" class="flex items-center gap-2.5 group shrink-0" aria-label="Muhammed Sinan home">
-        <span class="w-8 h-8 rounded-full bg-emeralddeep text-alabaster dark:bg-alabaster dark:text-obsidian flex items-center justify-center font-editorial text-sm font-semibold tracking-tight transition-transform group-hover:scale-105">MS</span>
-        <span class="text-sm font-medium tracking-wide uppercase text-ink dark:text-white">Muhammed Sinan</span>
-      </a>
+<header><div class="wrap hbar">
+  <a class="logo" href="#top"><b>MS</b> Muhammed Sinan</a>
+  <a class="hcta" href="#contact">Invite me to teach</a>
+</div></header>
 
-      <nav class="hidden md:flex items-center gap-7 text-[13px] font-medium text-slatebody dark:text-gray-400">
-        <a href="#teaching" class="nav-link hover:text-ink dark:hover:text-white transition-colors">Teaching</a>
-        <a href="#about" class="nav-link hover:text-ink dark:hover:text-white transition-colors">About</a>
-        <a href="#work" class="nav-link hover:text-ink dark:hover:text-white transition-colors">Experience</a>
-        <a href="#research" class="nav-link hover:text-ink dark:hover:text-white transition-colors">Research</a>
-        <a href="#journey" class="nav-link hover:text-ink dark:hover:text-white transition-colors">Journey</a>
-        <a href="#contact" class="nav-link hover:text-ink dark:hover:text-white transition-colors">Contact</a>
-      </nav>
-
-      <div class="flex items-center gap-2 shrink-0">
-        <button id="themeToggle" type="button" aria-label="Toggle color theme"
-          class="w-9 h-9 rounded-full border border-hairline dark:border-darkline flex items-center justify-center text-slatebody dark:text-gray-300 hover:bg-black/5 dark:hover:bg-white/10 transition-colors">
-          <i data-lucide="moon" class="w-4 h-4 dark:hidden"></i>
-          <i data-lucide="sun" class="w-4 h-4 hidden dark:block"></i>
-        </button>
-        <a href="#contact" class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-emeralddeep text-white dark:bg-alabaster dark:text-obsidian text-xs font-medium tracking-wide hover:bg-emeraldsoft dark:hover:bg-gray-200 transition-colors">
-          Invite me to teach
-        </a>
-        <button id="mobileMenuBtn" type="button" aria-label="Open menu"
-          class="md:hidden w-9 h-9 rounded-full border border-hairline dark:border-darkline flex items-center justify-center text-ink dark:text-white hover:bg-black/5 dark:hover:bg-white/10 transition-colors">
-          <i data-lucide="menu" class="w-4 h-4"></i>
-        </button>
+<div class="hero" id="top"><div class="wrap">
+  <div class="hgrid">
+    <div>
+      <span class="badge"><i></i> Open to teaching opportunities</span>
+      <h1>Muhammed <em>Sinan</em></h1>
+      <p class="role">Teacher · Researcher · Mentor</p>
+      <p class="punch">Arabic &amp; Islamic Studies, taught so students <b>actually get it.</b></p>
+      <p class="sub">Postgraduate researcher in Arabic Language &amp; Literature, Darul Huda Islamic University. Wayanad, Kerala.</p>
+      <div class="ctas">
+        <a class="btn b-gold" href="tel:+918606971566"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg>Call me</a>
+        <a class="btn b-wa" href="https://wa.me/918606971566?text=Assalamu%20alaikum%20Sinan%2C%20we%20would%20like%20to%20discuss%20a%20teaching%20opportunity." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"/></svg>WhatsApp</a>
       </div>
     </div>
+    <figure class="portrait">
+      <img src="assets/portrait.jpg" alt="Muhammed Sinan" fetchpriority="high">
+      <figcaption><b>Teacher · Researcher · Mentor</b><br>Wayanad, Kerala, India</figcaption>
+    </figure>
+  </div>
+  <div class="stats">
+    <div class="stat"><b><span data-count="40">0</span>+</b><span>Students guided</span></div>
+    <div class="stat"><b><span data-count="45">0</span></b><span>Days teaching in Assam</span></div>
+    <div class="stat"><b><span data-count="5">0</span></b><span>Languages</span></div>
+    <div class="stat"><b><span data-count="6">0</span></b><span>Leadership roles</span></div>
+  </div>
+</div></div>
 
-    <!-- Mobile Drawer -->
-    <div id="mobileMenu" class="hidden md:hidden border-t border-hairline dark:border-darkline bg-alabaster dark:bg-obsidian px-6 py-4">
-      <div class="flex flex-col gap-3 text-sm font-medium text-slatebody dark:text-gray-300">
-        <a href="#teaching" class="mobile-nav-link py-1 hover:text-ink dark:hover:text-white">Teaching</a>
-        <a href="#about" class="mobile-nav-link py-1 hover:text-ink dark:hover:text-white">About</a>
-        <a href="#work" class="mobile-nav-link py-1 hover:text-ink dark:hover:text-white">Experience</a>
-        <a href="#research" class="mobile-nav-link py-1 hover:text-ink dark:hover:text-white">Research</a>
-        <a href="#journey" class="mobile-nav-link py-1 hover:text-ink dark:hover:text-white">Journey</a>
-        <a href="#capabilities" class="mobile-nav-link py-1 hover:text-ink dark:hover:text-white">Teaching Skills</a>
-        <a href="#contact" class="mobile-nav-link py-1 hover:text-ink dark:hover:text-white">Contact</a>
-      </div>
+<section><div class="wrap">
+  <div class="shead rv"><p class="eyebrow">Why me</p><h2>What your institution <em>gains</em></h2></div>
+  <div class="grid">
+    <div class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></div><h3>Deep subject, simple words</h3><p>Arabic literature research, explained clearly.</p></div>
+    <div class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 0 20 15.3 15.3 0 0 1 0-20z"/></svg></div><h3>5 languages, one classroom</h3><p>Malayalam, Arabic, English, Urdu, Hindi.</p></div>
+    <div class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></div><h3>AI in the classroom</h3><p>Digital tools that keep students engaged.</p></div>
+    <div class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></div><h3>Mentor, not just teacher</h3><p>40+ students guided in research &amp; writing.</p></div>
+    <div class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg></div><h3>Programmes, organised</h3><p>Registration to final stage — handled.</p></div>
+    <div class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Values first</h3><p>Ethical, disciplined, student-centred.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="shead rv"><p class="eyebrow">Subjects</p><h2>I <em>teach</em></h2></div>
+  <div class="teach">
+    <div class="subject s1 rv"><span class="ar">العربية</span><small>Advanced</small><h3>Arabic</h3><p>Language &amp; literature, made simple.</p></div>
+    <div class="subject s2 rv"><span class="ar">الإسلام</span><small>Core</small><h3>Islamic Studies</h3><p>Clear, structured, values-based.</p></div>
+    <div class="subject s3 rv"><span class="ar">Aa</span><small>Advanced · BA</small><h3>English</h3><p>Language support &amp; academic writing.</p></div>
+  </div>
+  <div class="chips rv">
+    <span class="chip">Lesson planning</span><span class="chip">Assessment &amp; feedback</span>
+    <span class="chip">Research guidance</span><span class="chip">Public speaking</span>
+    <span class="chip"><b>+</b> AI &amp; software</span><span class="chip"><b>+</b> Leadership</span>
+    <span class="chip"><b>+</b> Event organisation</span>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="proof rv">
+    <p class="eyebrow">Proof</p>
+    <h2 class="serif" style="font-size:clamp(1.7rem,6vw,2.4rem);margin:6px 0 14px">Experience, in one glance</h2>
+    <div class="row"><span class="yr">45 days</span><div><b>Teaching in Assam</b><p>Real classrooms, real students.</p></div></div>
+    <div class="row"><span class="yr">40+</span><div><b>Academia — research guidance</b><p>Students mentored in writing &amp; dissertations.</p></div></div>
+    <div class="row"><span class="yr">2026</span><div><b>Sooq Ukkaz programme</b><p>Registration, rounds &amp; final stage organised.</p></div></div>
+    <div class="row"><span class="yr">2026</span><div><b>APPGRIN</b><p>Builds AI &amp; software — my classroom plus.</p></div></div>
+    <div class="row"><span class="yr">6</span><div><b>Leadership roles</b><p>Student leadership, service &amp; events.</p></div></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="shead rv"><p class="eyebrow">Research</p><h2>Subject depth <em>behind every lesson</em></h2></div>
+  <div class="grid resgrid">
+    <div class="card res rv"><p class="eyebrow">KMO Islamic Academy</p><h3>Prophetic Panegyrics in the Indian Subcontinent, with Special Reference to Kerala</h3><p class="ar">المدائح النبوية في شبه القارة الهندية</p></div>
+    <div class="card res rv"><p class="eyebrow">BA English</p><h3>The Role of Social Media in English Language Learning</h3><p>How students really learn English today.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="shead rv"><p class="eyebrow">Education</p><h2>Qualified &amp; <em>still learning</em></h2></div>
+  <div class="card edu rv">
+    <div class="row"><span class="yr">PG</span><div><b>Arabic Language &amp; Literature</b><p>Darul Huda Islamic University</p></div></div>
+    <div class="row"><span class="yr">BA</span><div><b>English</b><p>Sreenarayanaguru Open University</p></div></div>
+    <div class="row"><span class="yr">Title</span><div><b>Kalami</b><p>KMO Islamic Academy</p></div></div>
+  </div>
+  <div class="chips rv">
+    <span class="chip">Malayalam · Native</span><span class="chip">Arabic · Advanced</span>
+    <span class="chip">English · Advanced</span><span class="chip">Urdu</span><span class="chip">Hindi</span>
+  </div>
+  <div class="ref rv">
+    <p class="eyebrow">Reference</p>
+    <b>V. Jafar Hudawi</b>
+    <p>Head of Department, Arabic Language &amp; Literature — Darul Huda Islamic University</p>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="contact rv">
+    <p class="eyebrow">Next step</p>
+    <h2>Invite me <em>to teach.</em></h2>
+    <p>Teaching roles · Guest lectures · Workshops</p>
+    <div class="ctas">
+      <a class="btn b-gold" href="tel:+918606971566">Call +91 86069 71566</a>
+      <a class="btn b-wa" href="https://wa.me/918606971566?text=Assalamu%20alaikum%20Sinan%2C%20we%20would%20like%20to%20discuss%20a%20teaching%20opportunity." target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn b-ghost" href="mailto:sinanpawyd@gmail.com?subject=Teaching%20opportunity">Email</a>
     </div>
-  </header>
-
-  <main id="top" class="pt-16">
-
-    <!-- Hero -->
-    <section class="relative max-w-6xl mx-auto px-5 sm:px-8 pt-12 pb-16 lg:pt-20 lg:pb-24">
-      <div class="grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
-        <div class="lg:col-span-7 order-2 lg:order-1">
-          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-hairline dark:border-darkline bg-white/70 dark:bg-surface text-[11px] font-medium tracking-[0.14em] uppercase text-emeralddeep dark:text-emerald-300 mb-6">
-            <span class="w-1.5 h-1.5 rounded-full bg-brass"></span>
-            Open to teaching opportunities
-          </div>
-
-          <h1 class="font-editorial text-4xl sm:text-5xl lg:text-[3.6rem] font-semibold tracking-tight leading-[1.08] text-ink dark:text-white mb-6">
-            Making technology simple.<br />
-            <span class="italic font-medium text-emeralddeep dark:text-emerald-300">Making knowledge accessible.</span>
-          </h1>
-
-          <p class="text-base sm:text-[17px] leading-relaxed text-slatebody dark:text-gray-300 max-w-xl mb-8">
-            I’m <strong class="font-medium text-ink dark:text-white">Muhammed Sinan</strong> — <strong class="font-medium text-ink dark:text-white">Teacher · Researcher · Mentor</strong>. A postgraduate researcher in Arabic Language &amp; Literature who makes knowledge simple and accessible, with AI and technology as a classroom advantage. Based in Wayanad, Kerala, India.
-          </p>
-
-          <div class="flex flex-wrap items-center gap-3.5 mb-12">
-            <a href="tel:+918606971566" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-emeralddeep text-white dark:bg-alabaster dark:text-obsidian text-sm font-medium hover:bg-emeraldsoft dark:hover:bg-gray-200 transition-colors">
-              <i data-lucide="phone" class="w-4 h-4"></i>
-              Call Me
-            </a>
-            <a href="https://wa.me/918606971566?text=Assalamu%20alaikum%20Sinan%2C%20we%20would%20like%20to%20discuss%20a%20teaching%20opportunity." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-hairline dark:border-darkline bg-white dark:bg-surface text-sm font-medium text-ink dark:text-gray-100 hover:border-ink/30 dark:hover:border-white/30 transition-colors">
-              WhatsApp
-            </a>
-            <a href="#teaching" class="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-hairline dark:border-darkline bg-white dark:bg-surface text-sm font-medium text-ink dark:text-gray-100 hover:border-ink/30 dark:hover:border-white/30 transition-colors">
-              View Teaching Profile
-              <i data-lucide="arrow-down-right" class="w-4 h-4"></i>
-            </a>
-          </div>
-
-          <!-- Highlight Strip -->
-          <div class="grid grid-cols-2 sm:grid-cols-4 gap-6 pt-8 border-t border-hairline dark:border-darkline">
-            <div>
-              <div class="font-editorial text-2xl sm:text-3xl font-semibold text-ink dark:text-white">40+</div>
-              <div class="text-xs text-slatebody dark:text-gray-400 mt-1 leading-snug">Students guided</div>
-            </div>
-            <div>
-              <div class="font-editorial text-2xl sm:text-3xl font-semibold text-ink dark:text-white">6</div>
-              <div class="text-xs text-slatebody dark:text-gray-400 mt-1 leading-snug">Leadership positions</div>
-            </div>
-            <div>
-              <div class="font-editorial text-2xl sm:text-3xl font-semibold text-ink dark:text-white">5</div>
-              <div class="text-xs text-slatebody dark:text-gray-400 mt-1 leading-snug">Languages</div>
-            </div>
-            <div>
-              <div class="font-editorial text-2xl sm:text-3xl font-semibold text-ink dark:text-white">45</div>
-              <div class="text-xs text-slatebody dark:text-gray-400 mt-1 leading-snug">Days teaching in Assam</div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Portrait Column -->
-        <div class="lg:col-span-5 order-1 lg:order-2 flex justify-center lg:justify-end">
-          <div class="relative w-full max-w-[360px] lg:max-w-[390px]">
-            <div class="absolute -inset-3 rounded-[28px] border border-brass/25 dark:border-brass/20 pointer-events-none"></div>
-            <div class="relative aspect-[5/6] rounded-[22px] overflow-hidden portrait-frame shadow-2xl shadow-black/15 border border-black/10 dark:border-white/10">
-              <img
-                src="assets/portrait.jpg"
-                alt="Portrait of Muhammed Sinan"
-                class="w-full h-full object-cover object-top"
-              />
-              <div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-black/75 via-black/25 to-transparent"></div>
-              <div class="absolute bottom-4 left-4 right-4 flex items-end justify-between text-white">
-                <div>
-                  <p class="text-[11px] uppercase tracking-[0.16em] text-white/75">Based in</p>
-                  <p class="text-sm font-medium flex items-center gap-1.5 mt-0.5">
-                    <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brass"></i>
-                    Wayanad, Kerala, India
-                  </p>
-                </div>
-                <span class="px-2.5 py-1 rounded-full bg-white/15 backdrop-blur-md text-[11px] font-medium border border-white/20">
-                  Teacher · Researcher · Mentor
-                </span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- What your institution gains -->
-    <section id="teaching" class="border-t border-hairline dark:border-darkline">
-      <div class="max-w-6xl mx-auto px-5 sm:px-8 py-20 lg:py-24 reveal">
-        <div class="max-w-2xl mb-12">
-          <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-brass mb-3">01 · Teaching</p>
-          <h2 class="font-editorial text-3xl sm:text-4xl font-semibold tracking-tight text-ink dark:text-white mb-4">What your institution &amp; students gain with me</h2>
-          <p class="text-sm sm:text-[15px] text-slatebody dark:text-gray-400 leading-relaxed">Teaching first — with research, languages, leadership and technology as plus advantages in the classroom.</p>
-        </div>
-        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          <article class="card-hover p-7 rounded-2xl bg-white dark:bg-surface border border-hairline dark:border-darkline">
-            <div class="w-10 h-10 rounded-xl bg-emeralddeep/10 dark:bg-emerald-400/15 text-emeralddeep dark:text-emerald-300 flex items-center justify-center mb-5"><i data-lucide="languages" class="w-5 h-5"></i></div>
-            <h3 class="font-editorial text-xl font-semibold text-ink dark:text-white mb-2">Arabic + English teaching strength</h3>
-            <p class="text-sm leading-relaxed text-slatebody dark:text-gray-300">Advanced Arabic and English, with 5 languages in total for diverse classrooms.</p>
-          </article>
-          <article class="card-hover p-7 rounded-2xl bg-white dark:bg-surface border border-hairline dark:border-darkline">
-            <div class="w-10 h-10 rounded-xl bg-emeralddeep/10 dark:bg-emerald-400/15 text-emeralddeep dark:text-emerald-300 flex items-center justify-center mb-5"><i data-lucide="book-open" class="w-5 h-5"></i></div>
-            <h3 class="font-editorial text-xl font-semibold text-ink dark:text-white mb-2">Research-guided teaching</h3>
-            <p class="text-sm leading-relaxed text-slatebody dark:text-gray-300">Arabic literature and language-learning research brought into clear, structured lessons.</p>
-          </article>
-          <article class="card-hover p-7 rounded-2xl bg-white dark:bg-surface border border-hairline dark:border-darkline">
-            <div class="w-10 h-10 rounded-xl bg-emeralddeep/10 dark:bg-emerald-400/15 text-emeralddeep dark:text-emerald-300 flex items-center justify-center mb-5"><i data-lucide="sparkles" class="w-5 h-5"></i></div>
-            <h3 class="font-editorial text-xl font-semibold text-ink dark:text-white mb-2">AI &amp; technology in the classroom</h3>
-            <p class="text-sm leading-relaxed text-slatebody dark:text-gray-300">Digital tools, presentations and e-learning that keep students engaged.</p>
-          </article>
-          <article class="card-hover p-7 rounded-2xl bg-white dark:bg-surface border border-hairline dark:border-darkline">
-            <div class="w-10 h-10 rounded-xl bg-emeralddeep/10 dark:bg-emerald-400/15 text-emeralddeep dark:text-emerald-300 flex items-center justify-center mb-5"><i data-lucide="users" class="w-5 h-5"></i></div>
-            <h3 class="font-editorial text-xl font-semibold text-ink dark:text-white mb-2">Mentoring &amp; student leadership</h3>
-            <p class="text-sm leading-relaxed text-slatebody dark:text-gray-300">Guidance, discipline, programmes and events — 6 leadership positions held.</p>
-          </article>
-          <article class="card-hover p-7 rounded-2xl bg-white dark:bg-surface border border-hairline dark:border-darkline">
-            <div class="w-10 h-10 rounded-xl bg-emeralddeep/10 dark:bg-emerald-400/15 text-emeralddeep dark:text-emerald-300 flex items-center justify-center mb-5"><i data-lucide="pen-line" class="w-5 h-5"></i></div>
-            <h3 class="font-editorial text-xl font-semibold text-ink dark:text-white mb-2">Academic writing guidance</h3>
-            <p class="text-sm leading-relaxed text-slatebody dark:text-gray-300">Research and dissertation guidance through Academia — 40+ students guided.</p>
-          </article>
-          <article class="card-hover p-7 rounded-2xl bg-white dark:bg-surface border border-hairline dark:border-darkline">
-            <div class="w-10 h-10 rounded-xl bg-emeralddeep/10 dark:bg-emerald-400/15 text-emeralddeep dark:text-emerald-300 flex items-center justify-center mb-5"><i data-lucide="calendar-check" class="w-5 h-5"></i></div>
-            <h3 class="font-editorial text-xl font-semibold text-ink dark:text-white mb-2">Programme organisation</h3>
-            <p class="text-sm leading-relaxed text-slatebody dark:text-gray-300">Registration and event systems for academic programmes, including Sooq Ukkaz.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Philosophy -->
-    <section id="about" class="border-t border-hairline dark:border-darkline bg-white/60 dark:bg-surface/40">
-      <div class="max-w-6xl mx-auto px-5 sm:px-8 py-20 lg:py-24 reveal">
-        <div class="grid lg:grid-cols-12 gap-12 lg:gap-16">
-          <div class="lg:col-span-5">
-            <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-brass mb-3">02 · About</p>
-            <h2 class="font-editorial text-3xl sm:text-4xl font-semibold tracking-tight text-ink dark:text-white leading-tight mb-6">
-              Knowledge made simple. Students made independent.
-            </h2>
-            <blockquote class="border-l-2 border-brass pl-5 py-1 my-6">
-              <p class="font-editorial italic text-lg text-ink dark:text-gray-100 leading-relaxed">
-                “Life starts at the end of your comfort zone.”
-              </p>
-              <footer class="text-xs uppercase tracking-[0.14em] text-slatebody dark:text-gray-400 mt-2">Personal Motto</footer>
-            </blockquote>
-
-            <div class="pt-4">
-              <p class="text-[11px] font-semibold uppercase tracking-[0.14em] text-slatebody dark:text-gray-400 mb-3">Languages</p>
-              <div class="flex flex-wrap gap-2">
-                <span class="px-3 py-1.5 rounded-full text-xs border border-hairline dark:border-darkline bg-alabaster dark:bg-obsidian text-ink dark:text-gray-200"><strong class="font-medium">Malayalam</strong> · Native</span>
-                <span class="px-3 py-1.5 rounded-full text-xs border border-hairline dark:border-darkline bg-alabaster dark:bg-obsidian text-ink dark:text-gray-200"><strong class="font-medium">Arabic</strong> · Advanced</span>
-                <span class="px-3 py-1.5 rounded-full text-xs border border-hairline dark:border-darkline bg-alabaster dark:bg-obsidian text-ink dark:text-gray-200"><strong class="font-medium">English</strong> · Advanced</span>
-                <span class="px-3 py-1.5 rounded-full text-xs border border-hairline dark:border-darkline bg-alabaster dark:bg-obsidian text-ink dark:text-gray-200"><strong class="font-medium">Urdu</strong> · Intermediate</span>
-                <span class="px-3 py-1.5 rounded-full text-xs border border-hairline dark:border-darkline bg-alabaster dark:bg-obsidian text-ink dark:text-gray-200"><strong class="font-medium">Hindi</strong> · Intermediate</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="lg:col-span-7 flex flex-col justify-between gap-8">
-            <div class="space-y-4 text-[15px] sm:text-base leading-[1.78] text-slatebody dark:text-gray-300">
-              <p>
-                I am a teacher, researcher and mentor from Kerala, India. I am pursuing postgraduate studies in Arabic Language and Literature at <strong class="font-medium text-ink dark:text-white">Darul Huda Islamic University</strong>, hold a BA in English from <strong class="font-medium text-ink dark:text-white">Sreenarayanaguru Open University</strong>, and earned the Kalami title from <strong class="font-medium text-ink dark:text-white">KMO Islamic Academy</strong>.
-              </p>
-              <p>
-                My teaching philosophy is simple: make knowledge accessible, then help students become independent researchers and builders. Student leadership, community engagement and 45 days of teaching in Assam have shaped how I guide, motivate and organise learners.
-              </p>
-              <p>
-                Rooted in Islamic ethics and scholarly heritage, I bring AI and technology into the classroom as a plus — for clearer presentations, richer e-learning and stronger student engagement.
-              </p>
-              <p class="text-ink dark:text-gray-100 font-medium">
-                I believe good teaching simplifies knowledge, upholds ethical purpose, and empowers students for life.
-              </p>
-            </div>
-
-            <!-- Core Values -->
-            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-6 border-t border-hairline dark:border-darkline">
-              <div class="p-4 rounded-xl bg-alabaster dark:bg-obsidian border border-hairline/80 dark:border-darkline">
-                <i data-lucide="shield-check" class="w-4 h-4 text-emeralddeep dark:text-emerald-300 mb-2"></i>
-                <p class="text-sm font-medium text-ink dark:text-white">Integrity</p>
-              </div>
-              <div class="p-4 rounded-xl bg-alabaster dark:bg-obsidian border border-hairline/80 dark:border-darkline">
-                <i data-lucide="book-open" class="w-4 h-4 text-emeralddeep dark:text-emerald-300 mb-2"></i>
-                <p class="text-sm font-medium text-ink dark:text-white">Continuous Learning</p>
-              </div>
-              <div class="p-4 rounded-xl bg-alabaster dark:bg-obsidian border border-hairline/80 dark:border-darkline">
-                <i data-lucide="sparkles" class="w-4 h-4 text-emeralddeep dark:text-emerald-300 mb-2"></i>
-                <p class="text-sm font-medium text-ink dark:text-white">Innovation</p>
-              </div>
-              <div class="p-4 rounded-xl bg-alabaster dark:bg-obsidian border border-hairline/80 dark:border-darkline">
-                <i data-lucide="heart-handshake" class="w-4 h-4 text-emeralddeep dark:text-emerald-300 mb-2"></i>
-                <p class="text-sm font-medium text-ink dark:text-white">Compassion</p>
-              </div>
-            </div>
-
-            <!-- Interests -->
-            <div>
-              <p class="text-[11px] font-semibold uppercase tracking-[0.14em] text-slatebody dark:text-gray-400 mb-2.5">Beyond Teaching &amp; Study</p>
-              <p class="text-sm text-slatebody dark:text-gray-400 leading-relaxed">
-                Reading · Writing · Technology exploration · Academic research · Teaching · Mentoring · Social service · Travelling · Badminton · Chess
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Teaching Skills & Plus Advantages -->
-    <section id="capabilities" class="border-t border-hairline dark:border-darkline bg-white/60 dark:bg-surface/40">
-      <div class="max-w-6xl mx-auto px-5 sm:px-8 py-20 lg:py-24 reveal">
-        <div class="max-w-2xl mb-12">
-          <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-brass mb-3">03 · Teaching Skills</p>
-          <h2 class="font-editorial text-3xl sm:text-4xl font-semibold tracking-tight text-ink dark:text-white">
-            Teaching skills first. Everything else is a plus.
-          </h2>
-        </div>
-
-        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-8">
-          <div class="px-4 py-3.5 rounded-xl bg-white dark:bg-surface border border-hairline dark:border-darkline flex items-center gap-2.5">
-            <i data-lucide="graduation-cap" class="w-4 h-4 text-brass shrink-0"></i>
-            <span class="text-xs sm:text-sm font-medium text-ink dark:text-white">Teaching Expertise</span>
-          </div>
-          <div class="px-4 py-3.5 rounded-xl bg-white dark:bg-surface border border-hairline dark:border-darkline flex items-center gap-2.5">
-            <i data-lucide="presentation" class="w-4 h-4 text-brass shrink-0"></i>
-            <span class="text-xs sm:text-sm font-medium text-ink dark:text-white">Arabic &amp; English Teaching</span>
-          </div>
-          <div class="px-4 py-3.5 rounded-xl bg-white dark:bg-surface border border-hairline dark:border-darkline flex items-center gap-2.5">
-            <i data-lucide="flag" class="w-4 h-4 text-brass shrink-0"></i>
-            <span class="text-xs sm:text-sm font-medium text-ink dark:text-white">Student Mentoring</span>
-          </div>
-          <div class="px-4 py-3.5 rounded-xl bg-white dark:bg-surface border border-hairline dark:border-darkline flex items-center gap-2.5">
-            <i data-lucide="users" class="w-4 h-4 text-brass shrink-0"></i>
-            <span class="text-xs sm:text-sm font-medium text-ink dark:text-white">Classroom AI &amp; Technology</span>
-          </div>
-        </div>
-
-        <div class="grid md:grid-cols-3 gap-6 mb-10">
-          <div class="p-7 rounded-2xl bg-alabaster dark:bg-obsidian border border-hairline dark:border-darkline">
-            <div class="w-10 h-10 rounded-xl bg-emeralddeep/10 dark:bg-emerald-400/15 text-emeralddeep dark:text-emerald-300 flex items-center justify-center mb-5">
-              <i data-lucide="graduation-cap" class="w-5 h-5"></i>
-            </div>
-            <h3 class="font-editorial text-xl font-semibold text-ink dark:text-white mb-3">Teaching Skills</h3>
-            <ul class="space-y-2 text-sm text-slatebody dark:text-gray-300">
-              <li>Arabic language &amp; literature teaching</li>
-              <li>English language teaching &amp; support</li>
-              <li>Islamic studies</li>
-              <li>Lesson planning, assessment &amp; feedback</li>
-              <li>Presentation &amp; public speaking</li>
-            </ul>
-          </div>
-
-          <div class="p-7 rounded-2xl bg-alabaster dark:bg-obsidian border border-hairline dark:border-darkline">
-            <div class="w-10 h-10 rounded-xl bg-emeralddeep/10 dark:bg-emerald-400/15 text-emeralddeep dark:text-emerald-300 flex items-center justify-center mb-5">
-              <i data-lucide="sparkles" class="w-5 h-5"></i>
-            </div>
-            <h3 class="font-editorial text-xl font-semibold text-ink dark:text-white mb-3">Research &amp; Academic Guidance</h3>
-            <ul class="space-y-2 text-sm text-slatebody dark:text-gray-300">
-              <li>Academic writing &amp; dissertation guidance</li>
-              <li>Arabic literature research</li>
-              <li>English language-learning research</li>
-              <li>Analytical, descriptive &amp; comparative methods</li>
-              <li>Student mentoring</li>
-            </ul>
-          </div>
-
-          <div class="p-7 rounded-2xl bg-alabaster dark:bg-obsidian border border-hairline dark:border-darkline">
-            <div class="w-10 h-10 rounded-xl bg-emeralddeep/10 dark:bg-emerald-400/15 text-emeralddeep dark:text-emerald-300 flex items-center justify-center mb-5">
-              <i data-lucide="compass" class="w-5 h-5"></i>
-            </div>
-            <h3 class="font-editorial text-xl font-semibold text-ink dark:text-white mb-3">Plus Advantages</h3>
-            <ul class="space-y-2 text-sm text-slatebody dark:text-gray-300">
-              <li>AI &amp; technology in the classroom</li>
-              <li>AI-assisted software development (APPGRIN founder)</li>
-              <li>Leadership &amp; programme coordination</li>
-              <li>5 languages for diverse classrooms</li>
-              <li>Organisation &amp; event management</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="p-6 rounded-2xl bg-white dark:bg-surface border border-hairline dark:border-darkline flex flex-col sm:flex-row sm:items-center gap-4">
-          <span class="text-[11px] font-semibold uppercase tracking-[0.16em] text-brass shrink-0">Classroom Tools &amp; Platforms</span>
-          <div class="flex flex-wrap gap-2">
-            <span class="px-3 py-1 rounded-full text-xs bg-alabaster dark:bg-obsidian border border-hairline dark:border-darkline text-ink dark:text-gray-200">Gemini Pro</span>
-            <span class="px-3 py-1 rounded-full text-xs bg-alabaster dark:bg-obsidian border border-hairline dark:border-darkline text-ink dark:text-gray-200">Google AI Studio</span>
-            <span class="px-3 py-1 rounded-full text-xs bg-alabaster dark:bg-obsidian border border-hairline dark:border-darkline text-ink dark:text-gray-200">ChatGPT</span>
-            <span class="px-3 py-1 rounded-full text-xs bg-alabaster dark:bg-obsidian border border-hairline dark:border-darkline text-ink dark:text-gray-200">Claude</span>
-            <span class="px-3 py-1 rounded-full text-xs bg-alabaster dark:bg-obsidian border border-hairline dark:border-darkline text-ink dark:text-gray-200">GitHub</span>
-            <span class="px-3 py-1 rounded-full text-xs bg-alabaster dark:bg-obsidian border border-hairline dark:border-darkline text-ink dark:text-gray-200">Firebase</span>
-            <span class="px-3 py-1 rounded-full text-xs bg-alabaster dark:bg-obsidian border border-hairline dark:border-darkline text-ink dark:text-gray-200">Vercel</span>
-            <span class="px-3 py-1 rounded-full text-xs bg-alabaster dark:bg-obsidian border border-hairline dark:border-darkline text-ink dark:text-gray-200">Netlify</span>
-            <span class="px-3 py-1 rounded-full text-xs bg-alabaster dark:bg-obsidian border border-hairline dark:border-darkline text-ink dark:text-gray-200">Lovable</span>
-            <span class="px-3 py-1 rounded-full text-xs bg-alabaster dark:bg-obsidian border border-hairline dark:border-darkline text-ink dark:text-gray-200">Canva</span>
-            <span class="px-3 py-1 rounded-full text-xs bg-alabaster dark:bg-obsidian border border-hairline dark:border-darkline text-ink dark:text-gray-200">Microsoft Office &amp; Excel</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Experience that strengthens teaching -->
-    <section id="work" class="border-t border-hairline dark:border-darkline">
-      <div class="max-w-6xl mx-auto px-5 sm:px-8 py-20 lg:py-24 reveal">
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
-          <div>
-            <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-brass mb-3">04 · Experience</p>
-            <h2 class="font-editorial text-3xl sm:text-4xl font-semibold tracking-tight text-ink dark:text-white">
-              Experience that strengthens my teaching.
-            </h2>
-          </div>
-
-          <div role="tablist" aria-label="Filter experience items" class="inline-flex p-1 rounded-full bg-black/[0.04] dark:bg-white/[0.06] border border-hairline dark:border-darkline self-start">
-            <button type="button" role="tab" aria-selected="true" data-work-filter="all" class="work-filter tab-pill px-4 py-1.5 rounded-full text-xs font-medium bg-white dark:bg-surface text-ink dark:text-white shadow-sm">All</button>
-            <button type="button" role="tab" aria-selected="false" data-work-filter="project" class="work-filter tab-pill px-4 py-1.5 rounded-full text-xs font-medium text-slatebody dark:text-gray-400 hover:text-ink dark:hover:text-white">Programme &amp; Digital</button>
-            <button type="button" role="tab" aria-selected="false" data-work-filter="venture" class="work-filter tab-pill px-4 py-1.5 rounded-full text-xs font-medium text-slatebody dark:text-gray-400 hover:text-ink dark:hover:text-white">Guidance &amp; Plus</button>
-          </div>
-        </div>
-
-        <div id="workGrid" class="grid md:grid-cols-2 gap-6">
-          <!-- APPGRIN -->
-          <article data-kind="venture" class="work-card card-hover p-7 rounded-2xl bg-white dark:bg-surface border border-hairline dark:border-darkline hover:border-emeralddeep/40 dark:hover:border-emerald-400/40 flex flex-col justify-between">
-            <div>
-              <div class="flex items-center justify-between gap-3 mb-5">
-                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-medium bg-emeralddeep/10 text-emeralddeep dark:bg-emerald-400/15 dark:text-emerald-300">
-                  <span class="w-1.5 h-1.5 rounded-full bg-emeralddeep dark:bg-emerald-300"></span>
-                  Plus Advantage
-                </span>
-                <span class="text-xs font-medium text-slatebody dark:text-gray-400">2026 – Present</span>
-              </div>
-              <h3 class="font-editorial text-2xl font-semibold text-ink dark:text-white mb-1">APPGRIN</h3>
-              <p class="text-xs uppercase tracking-[0.12em] text-brass mb-4">Founder · Technology for the Classroom</p>
-              <p class="text-sm leading-relaxed text-slatebody dark:text-gray-300 mb-5">
-                Founding APPGRIN built my AI and software skills — a plus advantage I bring to the modern classroom through digital tools, presentations and e-learning.
-              </p>
-              <div class="flex flex-wrap gap-1.5 mb-6">
-                <span class="px-2.5 py-1 rounded-md text-[11px] bg-alabaster dark:bg-obsidian border border-hairline dark:border-darkline text-slatebody dark:text-gray-300">Classroom Technology</span>
-                <span class="px-2.5 py-1 rounded-md text-[11px] bg-alabaster dark:bg-obsidian border border-hairline dark:border-darkline text-slatebody dark:text-gray-300">AI Tools</span>
-                <span class="px-2.5 py-1 rounded-md text-[11px] bg-alabaster dark:bg-obsidian border border-hairline dark:border-darkline text-slatebody dark:text-gray-300">E-Learning</span>
-                <span class="px-2.5 py-1 rounded-md text-[11px] bg-alabaster dark:bg-obsidian border border-hairline dark:border-darkline text-slatebody dark:text-gray-300">Presentations</span>
-                <span class="px-2.5 py-1 rounded-md text-[11px] bg-alabaster dark:bg-obsidian border border-hairline dark:border-darkline text-slatebody dark:text-gray-300">Digital Literacy</span>
-              </div>
-            </div>
-            <div class="pt-4 border-t border-hairline dark:border-darkline flex items-center justify-between">
-              <span class="text-xs text-slatebody dark:text-gray-400">Technology skills for teaching</span>
-              <span class="text-xs font-medium text-emeralddeep dark:text-emerald-300">Plus advantage</span>
-            </div>
-          </article>
-
-          <!-- Sooq Ukkaz -->
-          <article data-kind="project" class="work-card card-hover p-7 rounded-2xl bg-white dark:bg-surface border border-hairline dark:border-darkline hover:border-emeralddeep/40 dark:hover:border-emerald-400/40 flex flex-col justify-between">
-            <div>
-              <div class="flex items-center justify-between gap-3 mb-5">
-                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-medium bg-brass/15 text-brass dark:bg-brass/20 dark:text-[#D4B475]">
-                  Programme Experience
-                </span>
-                <span class="text-xs font-medium text-slatebody dark:text-gray-400">2026</span>
-              </div>
-              <h3 class="font-editorial text-2xl font-semibold text-ink dark:text-white mb-1">Sooq Ukkaz</h3>
-              <p class="text-xs uppercase tracking-[0.12em] text-brass mb-4">Programme Registration &amp; Event Organisation</p>
-              <p class="text-sm leading-relaxed text-slatebody dark:text-gray-300 mb-5">
-                Organising registration, selection rounds and the final stage of an academic programme — practical programme coordination your institution can rely on.
-              </p>
-              <div class="flex flex-wrap gap-1.5 mb-6">
-                <span class="px-2.5 py-1 rounded-md text-[11px] bg-alabaster dark:bg-obsidian border border-hairline dark:border-darkline text-slatebody dark:text-gray-300">Registration Flow</span>
-                <span class="px-2.5 py-1 rounded-md text-[11px] bg-alabaster dark:bg-obsidian border border-hairline dark:border-darkline text-slatebody dark:text-gray-300">Selection Rounds</span>
-                <span class="px-2.5 py-1 rounded-md text-[11px] bg-alabaster dark:bg-obsidian border border-hairline dark:border-darkline text-slatebody dark:text-gray-300">Final Stage Portal</span>
-              </div>
-            </div>
-            <div class="pt-4 border-t border-hairline dark:border-darkline flex items-center justify-between">
-              <span class="text-xs text-slatebody dark:text-gray-400">Academic programme</span>
-              <span class="text-xs font-medium text-emeralddeep dark:text-emerald-300">Coordination strength</span>
-            </div>
-          </article>
-
-          <!-- Safe Fancy -->
-          <article data-kind="project" class="work-card card-hover p-7 rounded-2xl bg-white dark:bg-surface border border-hairline dark:border-darkline hover:border-emeralddeep/40 dark:hover:border-emerald-400/40 flex flex-col justify-between">
-            <div>
-              <div class="flex items-center justify-between gap-3 mb-5">
-                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-medium bg-brass/15 text-brass dark:bg-brass/20 dark:text-[#D4B475]">
-                  Programme Experience
-                </span>
-                <span class="text-xs font-medium text-slatebody dark:text-gray-400">2025</span>
-              </div>
-              <h3 class="font-editorial text-2xl font-semibold text-ink dark:text-white mb-1">Safe Fancy</h3>
-              <p class="text-xs uppercase tracking-[0.12em] text-brass mb-4">Practical Digital Literacy</p>
-              <p class="text-sm leading-relaxed text-slatebody dark:text-gray-300 mb-5">
-                Building a complete e-commerce application gave me practical digital literacy I can pass on to students learning in a digital world.
-              </p>
-              <div class="flex flex-wrap gap-1.5 mb-6">
-                <span class="px-2.5 py-1 rounded-md text-[11px] bg-alabaster dark:bg-obsidian border border-hairline dark:border-darkline text-slatebody dark:text-gray-300">Digital Literacy</span>
-                <span class="px-2.5 py-1 rounded-md text-[11px] bg-alabaster dark:bg-obsidian border border-hairline dark:border-darkline text-slatebody dark:text-gray-300">Practical Skills</span>
-                <span class="px-2.5 py-1 rounded-md text-[11px] bg-alabaster dark:bg-obsidian border border-hairline dark:border-darkline text-slatebody dark:text-gray-300">Web Tools</span>
-              </div>
-            </div>
-            <div class="pt-4 border-t border-hairline dark:border-darkline flex items-center justify-between">
-              <span class="text-xs text-slatebody dark:text-gray-400">Digital experience</span>
-              <span class="text-xs font-medium text-emeralddeep dark:text-emerald-300">Plus advantage</span>
-            </div>
-          </article>
-
-          <!-- Academia -->
-          <article data-kind="venture" class="work-card card-hover p-7 rounded-2xl bg-white dark:bg-surface border border-hairline dark:border-darkline hover:border-emeralddeep/40 dark:hover:border-emerald-400/40 flex flex-col justify-between">
-            <div>
-              <div class="flex items-center justify-between gap-3 mb-5">
-                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-medium bg-black/[0.05] text-slatebody dark:bg-white/10 dark:text-gray-300">
-                  Student Guidance
-                </span>
-                <span class="text-xs font-medium text-slatebody dark:text-gray-400">2026</span>
-              </div>
-              <h3 class="font-editorial text-2xl font-semibold text-ink dark:text-white mb-1">Academia</h3>
-              <p class="text-xs uppercase tracking-[0.12em] text-brass mb-4">Research &amp; Dissertation Guidance</p>
-              <p class="text-sm leading-relaxed text-slatebody dark:text-gray-300 mb-5">
-                An academic research and dissertation guidance initiative that guided 40+ students — structured scholarly support, feedback and mentoring.
-              </p>
-              <div class="flex flex-wrap gap-1.5 mb-6">
-                <span class="px-2.5 py-1 rounded-md text-[11px] bg-alabaster dark:bg-obsidian border border-hairline dark:border-darkline text-slatebody dark:text-gray-300">40+ Students Guided</span>
-                <span class="px-2.5 py-1 rounded-md text-[11px] bg-alabaster dark:bg-obsidian border border-hairline dark:border-darkline text-slatebody dark:text-gray-300">Academic Guidance</span>
-                <span class="px-2.5 py-1 rounded-md text-[11px] bg-alabaster dark:bg-obsidian border border-hairline dark:border-darkline text-slatebody dark:text-gray-300">Student Mentoring</span>
-              </div>
-            </div>
-            <div class="pt-4 border-t border-hairline dark:border-darkline flex items-center justify-between">
-              <span class="text-xs text-slatebody dark:text-gray-400">Initiative concluded</span>
-              <span class="text-xs font-medium text-slatebody dark:text-gray-400">Teaching Strength</span>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Research & Academic Recognition -->
-    <section id="research" class="border-t border-hairline dark:border-darkline bg-white/60 dark:bg-surface/40">
-      <div class="max-w-6xl mx-auto px-5 sm:px-8 py-20 lg:py-24 reveal">
-        <div class="max-w-2xl mb-12">
-          <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-brass mb-3">05 · Research</p>
-          <h2 class="font-editorial text-3xl sm:text-4xl font-semibold tracking-tight text-ink dark:text-white mb-4">
-            Subject expertise behind my teaching.
-          </h2>
-          <p class="text-sm sm:text-[15px] text-slatebody dark:text-gray-400 leading-relaxed">
-            Research in Arabic literature, Islamic studies and English language learning — the subject depth I bring to every lesson.
-          </p>
-        </div>
-
-        <div class="grid md:grid-cols-2 gap-6">
-          <!-- Research 1 -->
-          <article class="card-hover p-7 rounded-2xl bg-alabaster dark:bg-obsidian border border-hairline dark:border-darkline flex flex-col justify-between">
-            <div>
-              <p class="text-[11px] font-medium uppercase tracking-[0.14em] text-brass mb-3">KMO Islamic Academy · Undergraduate Research</p>
-              <h3 class="font-editorial text-xl sm:text-2xl font-semibold text-ink dark:text-white leading-snug mb-3">
-                Prophetic Panegyrics in the Indian Subcontinent with Special Reference to Kerala
-              </h3>
-              <p dir="rtl" lang="ar" class="font-arabic text-lg sm:text-xl text-emeralddeep dark:text-emerald-300 mb-4 text-right">
-                المدائح النبوية في شبه القارة الهندية مع التركيز الخاص على ولاية كيرلا
-              </p>
-              <p class="text-sm leading-relaxed text-slatebody dark:text-gray-400">
-                Explores the literary tradition of prophetic panegyrics in Indian Arabic literature, with particular focus on Kerala’s scholarly heritage.
-              </p>
-            </div>
-            <div class="pt-5 mt-6 border-t border-hairline dark:border-darkline flex items-center justify-between">
-              <span class="text-xs text-slatebody dark:text-gray-400">Arabic Literature</span>
-              <button type="button" data-research-id="panegyrics" class="open-research inline-flex items-center gap-1.5 text-xs font-medium text-emeralddeep dark:text-emerald-300 hover:underline underline-offset-4">
-                Read Overview
-                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
-              </button>
-            </div>
-          </article>
-
-          <!-- Research 2 -->
-          <article class="card-hover p-7 rounded-2xl bg-alabaster dark:bg-obsidian border border-hairline dark:border-darkline flex flex-col justify-between">
-            <div>
-              <p class="text-[11px] font-medium uppercase tracking-[0.14em] text-brass mb-3">Sreenarayanaguru Open University · BA English</p>
-              <h3 class="font-editorial text-xl sm:text-2xl font-semibold text-ink dark:text-white leading-snug mb-4">
-                The Role of Social Media in English Language Learning
-              </h3>
-              <p class="text-sm leading-relaxed text-slatebody dark:text-gray-400 mt-4">
-                Examines how modern social media environments interact with English language acquisition, literacy habits, and accessible informal learning.
-              </p>
-            </div>
-            <div class="pt-5 mt-6 border-t border-hairline dark:border-darkline flex items-center justify-between">
-              <span class="text-xs text-slatebody dark:text-gray-400">Language &amp; Media</span>
-              <button type="button" data-research-id="social-media" class="open-research inline-flex items-center gap-1.5 text-xs font-medium text-emeralddeep dark:text-emerald-300 hover:underline underline-offset-4">
-                Read Overview
-                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
-              </button>
-            </div>
-          </article>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- Journey (Interactive Tabs: Leadership / Experience / Education) -->
-    <section id="journey" class="border-t border-hairline dark:border-darkline">
-      <div class="max-w-6xl mx-auto px-5 sm:px-8 py-20 lg:py-24 reveal">
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
-          <div>
-            <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-brass mb-3">06 · Journey</p>
-            <h2 class="font-editorial text-3xl sm:text-4xl font-semibold tracking-tight text-ink dark:text-white">
-              Leadership, service &amp; education behind the teacher.
-            </h2>
-          </div>
-
-          <div role="tablist" aria-label="Journey timeline tabs" class="inline-flex p-1 rounded-full bg-black/[0.04] dark:bg-white/[0.06] border border-hairline dark:border-darkline self-start">
-            <button type="button" role="tab" aria-selected="true" data-journey-tab="leadership" class="journey-tab tab-pill px-4 py-1.5 rounded-full text-xs font-medium bg-white dark:bg-surface text-ink dark:text-white shadow-sm">Leadership (6)</button>
-            <button type="button" role="tab" aria-selected="false" data-journey-tab="experience" class="journey-tab tab-pill px-4 py-1.5 rounded-full text-xs font-medium text-slatebody dark:text-gray-400 hover:text-ink dark:hover:text-white">Experience (5)</button>
-            <button type="button" role="tab" aria-selected="false" data-journey-tab="education" class="journey-tab tab-pill px-4 py-1.5 rounded-full text-xs font-medium text-slatebody dark:text-gray-400 hover:text-ink dark:hover:text-white">Education (5)</button>
-          </div>
-        </div>
-
-        <div id="journeyContent" class="border-t border-hairline dark:border-darkline"></div>
-      </div>
-    </section>
-
-    <!-- Vision & Ambitions -->
-    <section id="vision" class="bg-emeralddeep text-alabaster dark:bg-[#10221E] relative overflow-hidden">
-      <div class="max-w-6xl mx-auto px-5 sm:px-8 py-20 lg:py-24 reveal relative z-10">
-        <div class="grid lg:grid-cols-12 gap-12 items-start">
-          <div class="lg:col-span-5">
-            <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#D4B475] mb-3">07 · Vision</p>
-            <h2 class="font-editorial text-3xl sm:text-4xl font-semibold tracking-tight leading-tight mb-6">
-              Empowering students for the decade ahead.
-            </h2>
-            <p class="text-sm sm:text-[15px] leading-relaxed text-white/80 mb-6">
-              Empowering students, and becoming one of Kerala’s leading AI-aware teachers — with ethical technology in service of education and community.
-            </p>
-            <p class="font-editorial italic text-base text-white/90 border-l-2 border-[#D4B475] pl-4">
-              “To be remembered as a simple, good human being who contributed substantially to the community.”
-            </p>
-          </div>
-
-          <div class="lg:col-span-7 grid sm:grid-cols-2 gap-5">
-            <div class="p-6 rounded-2xl bg-white/[0.06] border border-white/15">
-              <span class="text-xs font-semibold uppercase tracking-[0.16em] text-[#D4B475]">Vision</span>
-              <h3 class="font-editorial text-xl font-semibold mt-2 mb-2">An AI-Aware Teacher for Kerala</h3>
-              <p class="text-sm text-white/75 leading-relaxed">
-                Become one of Kerala’s leading AI-aware teachers, empowering students to become independent researchers and builders.
-              </p>
-            </div>
-
-            <div class="p-6 rounded-2xl bg-white/[0.06] border border-white/15">
-              <span class="text-xs font-semibold uppercase tracking-[0.16em] text-[#D4B475]">For Students</span>
-              <h3 class="font-editorial text-xl font-semibold mt-2 mb-2">Independent Researchers &amp; Builders</h3>
-              <p class="text-sm text-white/75 leading-relaxed">
-                Students who think clearly, research honestly, and use technology ethically.
-              </p>
-            </div>
-
-            <div class="sm:col-span-2 p-6 rounded-2xl bg-white/[0.08] border border-[#D4B475]/35">
-              <span class="text-xs font-semibold uppercase tracking-[0.16em] text-[#D4B475]">Ethical Technology</span>
-              <h3 class="font-editorial text-xl font-semibold mt-2 mb-2">Technology in Service of Education</h3>
-              <p class="text-sm text-white/85 leading-relaxed">
-                Ethical, value-centred technology that makes learning clearer, more accessible and more engaging for every student.
-              </p>
-            </div>
-
-            <div class="sm:col-span-2 p-6 rounded-2xl bg-white/[0.06] border border-white/15">
-              <span class="text-xs font-semibold uppercase tracking-[0.16em] text-[#D4B475]">In the Classroom</span>
-              <p class="text-sm text-white/80 leading-relaxed mt-2">
-                Clear lessons, honest guidance, strong mentoring — and digital tools used only where they genuinely help students learn.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section id="contact" class="border-t border-hairline dark:border-darkline">
-      <div class="max-w-6xl mx-auto px-5 sm:px-8 py-20 lg:py-24 reveal">
-        <div class="grid lg:grid-cols-12 gap-12 lg:gap-16">
-          <div class="lg:col-span-5">
-            <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-brass mb-3">08 · Contact</p>
-            <h2 class="font-editorial text-3xl sm:text-4xl font-semibold tracking-tight text-ink dark:text-white leading-tight mb-4">
-              Invite me to teach.
-            </h2>
-            <p class="text-sm sm:text-[15px] text-slatebody dark:text-gray-400 leading-relaxed mb-8">
-              Available for teaching opportunities, guest lectures, workshops and academic discussions.
-            </p>
-
-            <div class="space-y-3">
-              <div class="flex items-center justify-between gap-3 p-4 rounded-xl bg-white dark:bg-surface border border-hairline dark:border-darkline">
-                <div class="flex items-center gap-3 min-w-0">
-                  <i data-lucide="mail" class="w-4 h-4 text-emeralddeep dark:text-emerald-300 shrink-0"></i>
-                  <a href="mailto:sinanpawyd@gmail.com" class="text-sm font-medium text-ink dark:text-white truncate hover:underline">sinanpawyd@gmail.com</a>
-                </div>
-                <button type="button" data-copy="sinanpawyd@gmail.com" class="copy-btn text-xs font-medium text-slatebody dark:text-gray-400 hover:text-ink dark:hover:text-white px-2.5 py-1 rounded-md border border-hairline dark:border-darkline shrink-0">Copy</button>
-              </div>
-
-              <div class="flex items-center justify-between gap-3 p-4 rounded-xl bg-white dark:bg-surface border border-hairline dark:border-darkline">
-                <div class="flex items-center gap-3 min-w-0">
-                  <i data-lucide="phone" class="w-4 h-4 text-emeralddeep dark:text-emerald-300 shrink-0"></i>
-                  <a href="tel:+918606971566" class="text-sm font-medium text-ink dark:text-white truncate hover:underline">+91 8606971566</a>
-                </div>
-                <button type="button" data-copy="+91 8606971566" class="copy-btn text-xs font-medium text-slatebody dark:text-gray-400 hover:text-ink dark:hover:text-white px-2.5 py-1 rounded-md border border-hairline dark:border-darkline shrink-0">Copy</button>
-              </div>
-
-              <a href="https://www.instagram.com/sinan_wyd/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between gap-3 p-4 rounded-xl bg-white dark:bg-surface border border-hairline dark:border-darkline hover:border-emeralddeep/40 dark:hover:border-emerald-400/40 transition-colors">
-                <div class="flex items-center gap-3">
-                  <i data-lucide="instagram" class="w-4 h-4 text-emeralddeep dark:text-emerald-300 shrink-0"></i>
-                  <span class="text-sm font-medium text-ink dark:text-white">@sinan_wyd</span>
-                </div>
-                <i data-lucide="arrow-up-right" class="w-4 h-4 text-slatebody dark:text-gray-400"></i>
-              </a>
-
-              <div class="flex items-center gap-3 px-4 py-3 text-sm text-slatebody dark:text-gray-400">
-                <i data-lucide="map-pin" class="w-4 h-4 text-brass shrink-0"></i>
-                <span>Wayanad, Kerala, India</span>
-              </div>
-            </div>
-
-            <!-- Academic Reference -->
-            <div class="mt-8 pt-7 border-t border-hairline dark:border-darkline">
-              <p class="text-[11px] font-semibold uppercase tracking-[0.16em] text-brass mb-3">Reference</p>
-              <div class="p-4 rounded-xl bg-white dark:bg-surface border border-hairline dark:border-darkline">
-                <h3 class="text-sm font-semibold text-ink dark:text-white">V. Jafar Hudawi</h3>
-                <p class="text-xs text-slatebody dark:text-gray-400 mt-1 leading-snug">
-                  Head of Department, Arabic Language &amp; Literature<br />
-                  Darul Huda Islamic University
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div class="lg:col-span-7">
-            <form id="contactForm" class="p-7 sm:p-8 rounded-2xl bg-white dark:bg-surface border border-hairline dark:border-darkline space-y-5" novalidate>
-              <div class="grid sm:grid-cols-2 gap-5">
-                <div>
-                  <label for="senderName" class="block text-xs font-medium text-ink dark:text-gray-200 mb-2">Your Name</label>
-                  <input id="senderName" type="text" required placeholder="e.g. Arif Rahman"
-                    class="w-full px-4 py-2.5 rounded-xl text-sm bg-alabaster dark:bg-obsidian border border-hairline dark:border-darkline text-ink dark:text-white placeholder:text-gray-400 focus:outline-none focus:border-emeralddeep dark:focus:border-emerald-300 transition-colors" />
-                </div>
-                <div>
-                  <label for="senderEmail" class="block text-xs font-medium text-ink dark:text-gray-200 mb-2">Email Address</label>
-                  <input id="senderEmail" type="email" required placeholder="you@example.com"
-                    class="w-full px-4 py-2.5 rounded-xl text-sm bg-alabaster dark:bg-obsidian border border-hairline dark:border-darkline text-ink dark:text-white placeholder:text-gray-400 focus:outline-none focus:border-emeralddeep dark:focus:border-emerald-300 transition-colors" />
-                </div>
-              </div>
-
-              <div>
-                <label for="inquiryTopic" class="block text-xs font-medium text-ink dark:text-gray-200 mb-2">Topic</label>
-                <select id="inquiryTopic"
-                  class="w-full px-4 py-2.5 rounded-xl text-sm bg-alabaster dark:bg-obsidian border border-hairline dark:border-darkline text-ink dark:text-white focus:outline-none focus:border-emeralddeep dark:focus:border-emerald-300 transition-colors">
-                  <option value="Teaching Opportunity">Teaching Opportunity</option>
-                  <option value="Guest Lecture & Workshop">Guest Lecture &amp; Workshop</option>
-                  <option value="Academic Discussion">Academic Discussion</option>
-                  <option value="General Inquiry">General Inquiry</option>
-                </select>
-              </div>
-
-              <div>
-                <label for="senderMessage" class="block text-xs font-medium text-ink dark:text-gray-200 mb-2">Message</label>
-                <textarea id="senderMessage" rows="4" required placeholder="Tell me about the teaching opportunity, class, or workshop..."
-                  class="w-full px-4 py-2.5 rounded-xl text-sm bg-alabaster dark:bg-obsidian border border-hairline dark:border-darkline text-ink dark:text-white placeholder:text-gray-400 focus:outline-none focus:border-emeralddeep dark:focus:border-emerald-300 transition-colors resize-none"></textarea>
-              </div>
-
-              <div id="formError" class="hidden text-xs text-red-600 dark:text-red-400"></div>
-
-              <div class="flex flex-wrap items-center justify-between gap-4 pt-1">
-                <div class="flex flex-wrap gap-3">
-                  <button type="button" id="whatsappSend" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-emeralddeep text-white dark:bg-alabaster dark:text-obsidian text-sm font-medium hover:bg-emeraldsoft dark:hover:bg-gray-200 transition-colors">
-                    Send via WhatsApp
-                    <i data-lucide="send" class="w-4 h-4"></i>
-                  </button>
-                  <button type="submit" class="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-hairline dark:border-darkline bg-white dark:bg-surface text-sm font-medium text-ink dark:text-gray-100 hover:border-ink/30 dark:hover:border-white/30 transition-colors">
-                    Send via Email
-                    <i data-lucide="mail" class="w-4 h-4"></i>
-                  </button>
-                </div>
-              </div>
-
-              <div id="formSuccess" class="hidden p-4 rounded-xl bg-emeralddeep/10 dark:bg-emerald-400/10 border border-emeralddeep/20 dark:border-emerald-400/20 text-sm text-emeralddeep dark:text-emerald-200">
-                <p class="font-medium mb-1">Your message is ready to send.</p>
-                <p class="text-xs opacity-90 mb-3">Click below to open it directly in your email app addressed to sinanpawyd@gmail.com.</p>
-                <a id="mailtoLaunch" href="mailto:sinanpawyd@gmail.com" class="inline-flex items-center gap-1.5 text-xs font-semibold underline underline-offset-4">
-                  Open in Email App
-                  <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
-                </a>
-              </div>
-            </form>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- Footer -->
-  <footer class="border-t border-hairline dark:border-darkline py-10">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slatebody dark:text-gray-400">
-      <p>© 2026 Muhammed Sinan · Teacher · Researcher · Mentor · Wayanad, Kerala, India</p>
-      <div class="flex items-center gap-5">
-        <a href="#teaching" class="hover:text-ink dark:hover:text-white transition-colors">Teaching Profile</a>
-        <a href="https://www.instagram.com/sinan_wyd/" target="_blank" rel="noopener noreferrer" class="hover:text-ink dark:hover:text-white transition-colors">Instagram</a>
-        <a href="mailto:sinanpawyd@gmail.com" class="hover:text-ink dark:hover:text-white transition-colors">sinanpawyd@gmail.com</a>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Research Detail Modal -->
-  <div id="researchModal" class="modal-backdrop fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/55 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <div class="modal-panel w-full max-w-xl rounded-2xl bg-white dark:bg-surface border border-hairline dark:border-darkline shadow-2xl p-6 sm:p-8 relative">
-      <button id="closeModal" type="button" aria-label="Close research overview"
-        class="absolute top-4 right-4 w-8 h-8 rounded-full border border-hairline dark:border-darkline flex items-center justify-center text-slatebody dark:text-gray-300 hover:bg-black/5 dark:hover:bg-white/10">
-        <i data-lucide="x" class="w-4 h-4"></i>
-      </button>
-      <p id="modalEyebrow" class="text-[11px] font-semibold uppercase tracking-[0.16em] text-brass mb-2"></p>
-      <h3 id="modalTitle" class="font-editorial text-2xl font-semibold text-ink dark:text-white leading-snug mb-3"></h3>
-      <p id="modalArabic" dir="rtl" lang="ar" class="hidden font-arabic text-xl text-emeralddeep dark:text-emerald-300 text-right mb-4"></p>
-      <p id="modalBody" class="text-sm leading-relaxed text-slatebody dark:text-gray-300 mb-5"></p>
-      <div class="pt-4 border-t border-hairline dark:border-darkline flex flex-wrap gap-2" id="modalTags"></div>
+    <div class="cmeta">
+      <a href="mailto:sinanpawyd@gmail.com">sinanpawyd@gmail.com</a>
+      <a href="https://instagram.com/sinan_wyd/" target="_blank" rel="noopener">@sinan_wyd</a>
+      <span>Wayanad, Kerala, India</span>
     </div>
   </div>
+</div></section>
 
-  <!-- Journey Image / Poster Gallery Modal -->
-  <div id="galleryModal" class="modal-backdrop fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="galleryTitle">
-    <div class="modal-panel w-full max-w-3xl rounded-2xl bg-white dark:bg-surface border border-hairline dark:border-darkline shadow-2xl overflow-hidden relative">
-      <div class="flex items-center justify-between gap-4 px-5 py-4 border-b border-hairline dark:border-darkline">
-        <div class="min-w-0">
-          <p id="gallerySubtitle" class="text-[11px] font-semibold uppercase tracking-[0.14em] text-brass truncate"></p>
-          <h3 id="galleryTitle" class="font-editorial text-lg sm:text-xl font-semibold text-ink dark:text-white truncate"></h3>
-        </div>
-        <button id="closeGallery" type="button" aria-label="Close gallery"
-          class="w-8 h-8 rounded-full border border-hairline dark:border-darkline flex items-center justify-center text-slatebody dark:text-gray-300 hover:bg-black/5 dark:hover:bg-white/10 shrink-0">
-          <i data-lucide="x" class="w-4 h-4"></i>
-        </button>
-      </div>
-      <div class="relative bg-black/5 dark:bg-black/40 flex items-center justify-center min-h-[280px] max-h-[68vh]">
-        <img id="galleryImg" src="" alt="" class="max-h-[68vh] w-auto max-w-full object-contain" />
-        <button id="galleryPrev" type="button" aria-label="Previous image"
-          class="hidden absolute left-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-white/90 dark:bg-surface/90 text-ink dark:text-white border border-hairline dark:border-darkline shadow-md flex items-center justify-center hover:scale-105 transition-transform">
-          <i data-lucide="chevron-left" class="w-4 h-4"></i>
-        </button>
-        <button id="galleryNext" type="button" aria-label="Next image"
-          class="hidden absolute right-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-white/90 dark:bg-surface/90 text-ink dark:text-white border border-hairline dark:border-darkline shadow-md flex items-center justify-center hover:scale-105 transition-transform">
-          <i data-lucide="chevron-right" class="w-4 h-4"></i>
-        </button>
-      </div>
-      <div class="flex items-center justify-between gap-4 px-5 py-3 border-t border-hairline dark:border-darkline text-xs text-slatebody dark:text-gray-400">
-        <p id="galleryCaption" class="truncate"></p>
-        <span id="galleryCounter" class="shrink-0 font-medium"></span>
-      </div>
-    </div>
-  </div>
+<footer>© 2026 Muhammed Sinan · Teacher · Researcher · Mentor</footer>
 
-  <!-- Toast -->
-  <div id="toast" class="toast fixed bottom-6 left-6 z-50 px-4 py-2.5 rounded-full bg-ink text-white dark:bg-alabaster dark:text-obsidian text-xs font-medium shadow-xl flex items-center gap-2">
-    <i data-lucide="check" class="w-3.5 h-3.5 text-emerald-400 dark:text-emeralddeep"></i>
-    <span id="toastText">Copied</span>
-  </div>
+<nav class="bar" aria-label="Quick contact">
+  <a class="call" href="tel:+918606971566"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg>Call</a>
+  <a class="wa" href="https://wa.me/918606971566?text=Assalamu%20alaikum%20Sinan%2C%20we%20would%20like%20to%20discuss%20a%20teaching%20opportunity." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"/></svg>WhatsApp</a>
+</nav>
 
-
-  <script>
-    // Icons
-    lucide.createIcons();
-
-    // Theme toggle with safe localStorage
-    const htmlEl = document.documentElement;
-    const themeToggle = document.getElementById('themeToggle');
-    try {
-      if (localStorage.getItem('ms_theme') === 'dark') {
-        htmlEl.classList.add('dark');
-      }
-    } catch (e) {}
-
-    themeToggle.addEventListener('click', () => {
-      htmlEl.classList.toggle('dark');
-      try {
-        localStorage.setItem('ms_theme', htmlEl.classList.contains('dark') ? 'dark' : 'light');
-      } catch (e) {}
-    });
-
-    // Mobile drawer
-    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
-    const mobileMenu = document.getElementById('mobileMenu');
-    mobileMenuBtn.addEventListener('click', () => {
-      mobileMenu.classList.toggle('hidden');
-    });
-    document.querySelectorAll('.mobile-nav-link').forEach((link) => {
-      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
-    });
-
-    // Reveal animations
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.12 });
-    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
-
-    // Work filter tabs
-    const filterButtons = document.querySelectorAll('.work-filter');
-    const workCards = document.querySelectorAll('.work-card');
-    filterButtons.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const filter = btn.dataset.workFilter;
-        filterButtons.forEach((b) => {
-          const active = b === btn;
-          b.setAttribute('aria-selected', String(active));
-          b.className = active
-            ? 'work-filter tab-pill px-4 py-1.5 rounded-full text-xs font-medium bg-white dark:bg-surface text-ink dark:text-white shadow-sm'
-            : 'work-filter tab-pill px-4 py-1.5 rounded-full text-xs font-medium text-slatebody dark:text-gray-400 hover:text-ink dark:hover:text-white';
-        });
-        workCards.forEach((card) => {
-          const match = filter === 'all' || card.dataset.kind === filter;
-          card.style.display = match ? '' : 'none';
-        });
-      });
-    });
-
-    // Journey timeline data
-    const journeyData = {
-      leadership: [
-        {
-          period: '2026 – Present',
-          role: 'Executive Member',
-          org: 'SKSSF',
-          detail: 'Ongoing community participation and organisational engagement.',
-          images: [{ src: 'assets/posters/skssf.jpg', caption: 'SKSSF Executive Committee Poster' }]
-        },
-        {
-          period: '2026',
-          role: 'Public Relations Officer',
-          org: 'Department of Arabic Language & Literature, Darul Huda Islamic University',
-          detail: 'One-year term; coordinated Sooq Ukkaz, Al-Arabi, and other departmental programmes.',
-          images: [{ src: 'assets/posters/pro.jpg', caption: 'Department of Arabic Language & Literature — General Committee (2026–27)' }]
-        },
-        {
-          period: '2024',
-          role: 'Arabic Language Hub Chairman',
-          org: 'KISWA',
-          detail: 'One-year term; organised events, managed teams, and introduced daily afternoon Khutbah practice sessions for postgraduate students.',
-        },
-        {
-          period: '2024',
-          role: 'Arts Festival Team Leader',
-          org: 'MAJARRAH',
-          detail: 'Managed and encouraged the team; achieved second prize in both arts and sports.',
-        },
-        {
-          period: '2022 – 2023',
-          role: 'Student Union Arts Wing Chairman',
-          org: 'KISWA / KMO Islamic Academy',
-          detail: 'Two-year term; launched an expo and led the Arts Wing from last place to first in institutional wing rankings.',
-        },
-        {
-          period: '2021 – 2024',
-          role: 'Class Union Vice President',
-          org: 'ETHIHAD FRIENDS, KMO Islamic Academy',
-          detail: 'Four-year term; organised events and managed teams across the academic community.',
-        },
-      ],
-      experience: [
-        {
-          period: '2026 – Present',
-          role: 'Founder',
-          org: 'APPGRIN',
-          detail: 'AI and software skills that strengthen classroom technology and e-learning.',
-        },
-        {
-          period: '2026 – Present',
-          role: 'Executive Member',
-          org: 'SKSSF',
-          detail: 'Active community service and organisational coordination.',
-          images: [{ src: 'assets/posters/skssf.jpg', caption: 'SKSSF Executive Committee Poster' }]
-        },
-        {
-          period: '2026',
-          role: 'Founder',
-          org: 'Academia',
-          detail: 'Research and dissertation guidance for 40+ students (initiative concluded).',
-        },
-        {
-          period: '2025 & 2026',
-          role: 'Imam',
-          org: 'Juma Masjid, Kerala',
-          detail: 'Served seven days after Ramadan in each year.',
-        },
-        {
-          period: '2025',
-          role: 'Regional Program Coordinator (RPC) Assistant',
-          org: 'HADIA · Karimganj (Sribhumi), Assam',
-          detail: '45 days in Assam focused on Maktab development, educational guidance, basic English classes for grades 1–10, and sessions for grades 11–12.',
-        },
-      ],
-      education: [
-        {
-          period: '2025 – 2027',
-          role: 'Hudawi (Pursuing)',
-          org: 'Darul Huda Islamic University',
-          detail: 'Department of Arabic Language and Literature. Expected completion in 2027.',
-        },
-        {
-          period: '2023 – 2026',
-          role: 'BA English (Graduated)',
-          org: 'Sreenarayanaguru Open University',
-          detail: 'Completed degree research examining social media and English language learning.',
-        },
-        {
-          period: 'Graduated',
-          role: 'Kalami · Undergraduate Islamic Education',
-          org: 'KMO Islamic Academy',
-          detail: 'Completed prior to joining postgraduate studies at Darul Huda Islamic University.',
-        },
-        {
-          period: '2023',
-          role: 'Higher Secondary',
-          org: 'Board of Higher Secondary Examination, Kerala',
-          detail: 'Higher secondary qualification.',
-        },
-        {
-          period: '2020',
-          role: 'Secondary Education',
-          org: 'National Institute of Open Schooling (NIOS)',
-          detail: 'Secondary qualification.',
-        },
-      ],
-    };
-
-    const journeyContent = document.getElementById('journeyContent');
-    function renderJourney(key) {
-      const rows = journeyData[key] || [];
-      journeyContent.innerHTML = rows.map((item, idx) => {
-        const hasImages = Array.isArray(item.images) && item.images.length > 0;
-        const imgCount = hasImages ? item.images.length : 0;
-        const btnLabel = imgCount > 1 ? `View Photos (${imgCount})` : 'View Poster';
-        const mediaBtn = hasImages
-          ? `<button type="button" data-journey-key="${key}" data-journey-idx="${idx}"
-               class="open-gallery mt-3 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium border border-hairline dark:border-darkline text-emeralddeep dark:text-emerald-300 bg-alabaster dark:bg-obsidian hover:border-emeralddeep/50 dark:hover:border-emerald-300/50 transition-colors">
-               <i data-lucide="image" class="w-3.5 h-3.5"></i>
-               ${btnLabel}
-             </button>`
-          : '';
-        return `
-        <div class="grid md:grid-cols-12 gap-2 md:gap-8 py-6 border-b border-hairline dark:border-darkline items-baseline">
-          <div class="md:col-span-3 text-xs font-medium uppercase tracking-[0.12em] text-brass">${item.period}</div>
-          <div class="md:col-span-4">
-            <h3 class="text-base font-semibold text-ink dark:text-white">${item.role}</h3>
-            <p class="text-xs text-slatebody dark:text-gray-400 mt-1">${item.org}</p>
-          </div>
-          <div class="md:col-span-5 text-sm leading-relaxed text-slatebody dark:text-gray-300 mt-1 md:mt-0">
-            <p>${item.detail}</p>
-            ${mediaBtn}
-          </div>
-        </div>`;
-      }).join('');
-      lucide.createIcons();
+<script>
+(function(){
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // reveal on scroll
+  var els = document.querySelectorAll('.rv');
+  if (reduced || !('IntersectionObserver' in window)) {
+    els.forEach(function(e){ e.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if (en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, {threshold: .12});
+    els.forEach(function(e){ io.observe(e); });
+  }
+  // count-up stats
+  document.querySelectorAll('[data-count]').forEach(function(el){
+    var target = parseInt(el.getAttribute('data-count'), 10);
+    if (reduced){ el.textContent = target; return; }
+    var start = null;
+    function step(ts){
+      if (!start) start = ts;
+      var p = Math.min((ts - start) / 1100, 1);
+      el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3)));
+      if (p < 1) requestAnimationFrame(step);
     }
-
-    // Lightbox gallery logic for Journey posters / photos
-    // To add images to any Leadership, Experience, or Education item above, add:
-    //   images: [{ src: 'assets/posters/my-poster.jpg', caption: 'Event poster' }]
-    const galleryModal = document.getElementById('galleryModal');
-    const galleryTitle = document.getElementById('galleryTitle');
-    const gallerySubtitle = document.getElementById('gallerySubtitle');
-    const galleryImg = document.getElementById('galleryImg');
-    const galleryCaption = document.getElementById('galleryCaption');
-    const galleryCounter = document.getElementById('galleryCounter');
-    const galleryPrev = document.getElementById('galleryPrev');
-    const galleryNext = document.getElementById('galleryNext');
-    let activeGallery = [];
-    let activeGalleryIndex = 0;
-
-    function updateGalleryView() {
-      if (!activeGallery.length) return;
-      const slide = activeGallery[activeGalleryIndex];
-      galleryImg.src = slide.src;
-      galleryImg.alt = slide.caption || galleryTitle.textContent;
-      galleryCaption.textContent = slide.caption || '';
-      galleryCounter.textContent = activeGallery.length > 1 ? `${activeGalleryIndex + 1} / ${activeGallery.length}` : '1 / 1';
-      const showNav = activeGallery.length > 1;
-      galleryPrev.classList.toggle('hidden', !showNav);
-      galleryNext.classList.toggle('hidden', !showNav);
-    }
-
-    function openGallery(item) {
-      activeGallery = item.images || [];
-      if (!activeGallery.length) return;
-      activeGalleryIndex = 0;
-      galleryTitle.textContent = item.role;
-      gallerySubtitle.textContent = `${item.period} · ${item.org}`;
-      updateGalleryView();
-      galleryModal.classList.add('open');
-    }
-
-    function closeGalleryModal() {
-      galleryModal.classList.remove('open');
-    }
-
-    journeyContent.addEventListener('click', (e) => {
-      const btn = e.target.closest('.open-gallery');
-      if (!btn) return;
-      const item = (journeyData[btn.dataset.journeyKey] || [])[Number(btn.dataset.journeyIdx)];
-      if (item) openGallery(item);
-    });
-
-    galleryPrev.addEventListener('click', () => {
-      if (!activeGallery.length) return;
-      activeGalleryIndex = (activeGalleryIndex - 1 + activeGallery.length) % activeGallery.length;
-      updateGalleryView();
-    });
-    galleryNext.addEventListener('click', () => {
-      if (!activeGallery.length) return;
-      activeGalleryIndex = (activeGalleryIndex + 1) % activeGallery.length;
-      updateGalleryView();
-    });
-    document.getElementById('closeGallery').addEventListener('click', closeGalleryModal);
-    galleryModal.addEventListener('click', (e) => {
-      if (e.target === galleryModal) closeGalleryModal();
-    });
-    renderJourney('leadership');
-
-    const journeyTabs = document.querySelectorAll('.journey-tab');
-    journeyTabs.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const tab = btn.dataset.journeyTab;
-        journeyTabs.forEach((b) => {
-          const active = b === btn;
-          b.setAttribute('aria-selected', String(active));
-          b.className = active
-            ? 'journey-tab tab-pill px-4 py-1.5 rounded-full text-xs font-medium bg-white dark:bg-surface text-ink dark:text-white shadow-sm'
-            : 'journey-tab tab-pill px-4 py-1.5 rounded-full text-xs font-medium text-slatebody dark:text-gray-400 hover:text-ink dark:hover:text-white';
-        });
-        renderJourney(tab);
-      });
-    });
-
-    // Research detail modal
-    const researchDetails = {
-      panegyrics: {
-        eyebrow: 'KMO Islamic Academy · Undergraduate Degree Research',
-        title: 'Prophetic Panegyrics in the Indian Subcontinent with Special Reference to Kerala',
-        arabic: 'المدائح النبوية في شبه القارة الهندية مع التركيز الخاص على ولاية كيرلا',
-        body: 'An undergraduate research study exploring the rich tradition of prophetic panegyrics in Indian Arabic literature, with special emphasis on Kerala’s scholarly and literary contributions. This summary reflects the preliminary research overview compiled in the portfolio profile.',
-        tags: ['Arabic Literature', 'Islamic Studies', 'Literary Criticism', 'Descriptive & Analytical'],
-      },
-      'social-media': {
-        eyebrow: 'Sreenarayanaguru Open University · BA English Research',
-        title: 'The Role of Social Media in English Language Learning',
-        arabic: '',
-        body: 'A BA English degree research study examining how social media platforms interact with English language learning, communication practice, and everyday learner engagement. This summary reflects the preliminary research overview compiled in the portfolio profile.',
-        tags: ['English Language Learning', 'Social Media', 'Qualitative Approach', 'Comparative Analysis'],
-      },
-    };
-
-    const modal = document.getElementById('researchModal');
-    const modalEyebrow = document.getElementById('modalEyebrow');
-    const modalTitle = document.getElementById('modalTitle');
-    const modalArabic = document.getElementById('modalArabic');
-    const modalBody = document.getElementById('modalBody');
-    const modalTags = document.getElementById('modalTags');
-
-    function closeModal() {
-      modal.classList.remove('open');
-    }
-    document.querySelectorAll('.open-research').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const info = researchDetails[btn.dataset.researchId];
-        if (!info) return;
-        modalEyebrow.textContent = info.eyebrow;
-        modalTitle.textContent = info.title;
-        if (info.arabic) {
-          modalArabic.textContent = info.arabic;
-          modalArabic.classList.remove('hidden');
-        } else {
-          modalArabic.classList.add('hidden');
-        }
-        modalBody.textContent = info.body;
-        modalTags.innerHTML = info.tags.map((t) =>
-          `<span class="px-2.5 py-1 rounded-full text-[11px] bg-alabaster dark:bg-obsidian border border-hairline dark:border-darkline text-slatebody dark:text-gray-300">${t}</span>`
-        ).join('');
-        modal.classList.add('open');
-      });
-    });
-    document.getElementById('closeModal').addEventListener('click', closeModal);
-    modal.addEventListener('click', (e) => {
-      if (e.target === modal) closeModal();
-    });
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') {
-        closeModal();
-        closeGalleryModal();
-      } else if (galleryModal.classList.contains('open')) {
-        if (e.key === 'ArrowLeft') galleryPrev.click();
-        if (e.key === 'ArrowRight') galleryNext.click();
-      }
-    });
-
-    // Toast + Copy
-    const toast = document.getElementById('toast');
-    const toastText = document.getElementById('toastText');
-    let toastTimer;
-    function showToast(msg) {
-      toastText.textContent = msg;
-      toast.classList.add('show');
-      clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => toast.classList.remove('show'), 2400);
-    }
-
-    document.querySelectorAll('.copy-btn').forEach((btn) => {
-      btn.addEventListener('click', async () => {
-        const val = btn.dataset.copy;
-        try {
-          await navigator.clipboard.writeText(val);
-        } catch (err) {
-          const ta = document.createElement('textarea');
-          ta.value = val;
-          ta.style.position = 'fixed';
-          ta.style.opacity = '0';
-          document.body.appendChild(ta);
-          ta.select();
-          try { document.execCommand('copy'); } catch (e) {}
-          document.body.removeChild(ta);
-        }
-        showToast(`Copied ${val}`);
-      });
-    });
-
-    // Contact form validation & mailto handoff
-    const contactForm = document.getElementById('contactForm');
-    const formError = document.getElementById('formError');
-    const formSuccess = document.getElementById('formSuccess');
-    const mailtoLaunch = document.getElementById('mailtoLaunch');
-
-    contactForm.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const name = document.getElementById('senderName').value.trim();
-      const email = document.getElementById('senderEmail').value.trim();
-      const topic = document.getElementById('inquiryTopic').value;
-      const msg = document.getElementById('senderMessage').value.trim();
-
-      if (!name || !email || !msg) {
-        formError.textContent = 'Please complete your name, email address, and message.';
-        formError.classList.remove('hidden');
-        formSuccess.classList.add('hidden');
-        return;
-      }
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-        formError.textContent = 'Please enter a valid email address.';
-        formError.classList.remove('hidden');
-        formSuccess.classList.add('hidden');
-        return;
-      }
-
-      formError.classList.add('hidden');
-      const subject = encodeURIComponent(`[Portfolio] ${topic} — ${name}`);
-      const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\nTopic: ${topic}\n\n${msg}`);
-      mailtoLaunch.href = `mailto:sinanpawyd@gmail.com?subject=${subject}&body=${body}`;
-      formSuccess.classList.remove('hidden');
-      lucide.createIcons();
-      showToast('Message prepared for email');
-    });
-
-    document.getElementById('whatsappSend').addEventListener('click', () => {
-      const name = document.getElementById('senderName').value.trim();
-      const email = document.getElementById('senderEmail').value.trim();
-      const topic = document.getElementById('inquiryTopic').value;
-      const msg = document.getElementById('senderMessage').value.trim();
-      if (!name || !msg) {
-        formError.textContent = 'Please complete your name and message.';
-        formError.classList.remove('hidden');
-        return;
-      }
-      formError.classList.add('hidden');
-      const text = encodeURIComponent(`Assalamu alaikum Sinan,\nName: ${name}${email ? '\nEmail: ' + email : ''}\nTopic: ${topic}\n\n${msg}`);
-      window.open(`https://wa.me/918606971566?text=${text}`, '_blank', 'noopener');
-    });
-
-    // Register PWA service worker
-    if ('serviceWorker' in navigator) {
-      window.addEventListener('load', () => {
-        navigator.serviceWorker.register('sw.js').catch(() => {});
-      });
-    }
-  </script>
+    requestAnimationFrame(step);
+  });
+  // PWA
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function(){ navigator.serviceWorker.register('sw.js').catch(function(){}); });
+  }
+})();
+</script>
 </body>
 </html>
